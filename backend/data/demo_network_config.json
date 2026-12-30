@@ -1,0 +1,142 @@
+{
+  "network_name": "Chhatrapati Sambhajinagar Simulated Multi-Route Bus Network (MVP Demo)",
+  "source_label": "DEMO_SIMULATED",
+  "badge_text": "DEMO MODE — SIMULATED BUS SCHEDULE",
+  "network_disclaimer": "Simulated transportation network for MVP demonstration. Not an official operational bus network.",
+  "timezone": "Asia/Kolkata",
+  "fare_policy": {
+    "currency": "INR",
+    "minimum_fare_inr": 10,
+    "transfer_policy": "PER_LEG_SUM",
+    "transfer_policy_description": "Each bus leg is priced using the configured distance fare slab; total transfer fare is the sum of leg fares (DEMO_SIMULATED).",
+    "slabs": [
+      { "min_km": 0.0, "max_km": 3.0, "fare_inr": 10, "label": "Up to 3 km (Minimum fare)" },
+      { "min_km": 3.0, "max_km": 5.0, "fare_inr": 15, "label": "3–5 km" },
+      { "min_km": 5.0, "max_km": 8.0, "fare_inr": 20, "label": "5–8 km" },
+      { "min_km": 8.0, "max_km": 12.0, "fare_inr": 25, "label": "8–12 km" },
+      { "min_km": 12.0, "max_km": null, "fare_inr": 30, "label": "Above 12 km" }
+    ]
+  },
+  "routes": [
+    {
+      "route_id": "DEMO-17",
+      "route_name": "Mill Corner → University Gate",
+      "direction": "FORWARD",
+      "frequency_minutes": 20,
+      "first_departure": "07:00",
+      "last_departure": "21:00",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["3624", "3582", "3580", "3617", "3265", "2991"],
+      "segment_durations_minutes": [3, 3, 4, 4, 4]
+    },
+    {
+      "route_id": "DEMO-18",
+      "route_name": "University Gate → Mill Corner",
+      "direction": "REVERSE",
+      "frequency_minutes": 20,
+      "first_departure": "07:10",
+      "last_departure": "21:10",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["2991", "3265", "3617", "3580", "3582", "3624"],
+      "segment_durations_minutes": [4, 4, 4, 3, 3]
+    },
+    {
+      "route_id": "DEMO-21",
+      "route_name": "Railway Station → Central Bus Stand → Mill Corner",
+      "direction": "FORWARD",
+      "frequency_minutes": 15,
+      "first_departure": "06:30",
+      "last_departure": "22:00",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["3293", "3506", "2884", "3426", "2915", "3624"],
+      "segment_durations_minutes": [4, 5, 3, 4, 3]
+    },
+    {
+      "route_id": "DEMO-22",
+      "route_name": "Mill Corner → Central Bus Stand → Railway Station",
+      "direction": "REVERSE",
+      "frequency_minutes": 15,
+      "first_departure": "06:40",
+      "last_departure": "22:10",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["3624", "2915", "3426", "2884", "3506", "3293"],
+      "segment_durations_minutes": [3, 4, 3, 5, 4]
+    },
+    {
+      "route_id": "DEMO-31",
+      "route_name": "Baba Petrol Pump → Kranti Chowk → CIDCO Bus Stand (Jalna Rd)",
+      "direction": "FORWARD",
+      "frequency_minutes": 25,
+      "first_departure": "07:00",
+      "last_departure": "21:35",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["2884", "2985", "3513", "3218", "2850", "3505", "3068", "2939", "2938"],
+      "segment_durations_minutes": [3, 4, 5, 3, 4, 4, 4, 2]
+    },
+    {
+      "route_id": "DEMO-32",
+      "route_name": "CIDCO Bus Stand → Kranti Chowk → Baba Petrol Pump (Jalna Rd)",
+      "direction": "REVERSE",
+      "frequency_minutes": 25,
+      "first_departure": "07:10",
+      "last_departure": "21:45",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["2938", "2939", "3068", "3505", "2850", "3218", "3513", "2985", "2884"],
+      "segment_durations_minutes": [2, 4, 4, 4, 3, 5, 4, 3]
+    },
+    {
+      "route_id": "DEMO-41",
+      "route_name": "Mill Corner → Aurangpura → Kranti Chowk → CIDCO Bus Stand (Express)",
+      "direction": "FORWARD",
+      "frequency_minutes": 30,
+      "first_departure": "07:30",
+      "last_departure": "20:30",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat",
+      "operating_days_label": "Monday–Saturday",
+      "stop_external_ids": ["3624", "2877", "3513", "3218", "3505", "2938"],
+      "segment_durations_minutes": [5, 6, 5, 6, 6]
+    },
+    {
+      "route_id": "DEMO-42",
+      "route_name": "CIDCO Bus Stand → Kranti Chowk → Aurangpura → Mill Corner (Express)",
+      "direction": "REVERSE",
+      "frequency_minutes": 30,
+      "first_departure": "07:45",
+      "last_departure": "20:45",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat",
+      "operating_days_label": "Monday–Saturday",
+      "stop_external_ids": ["2938", "3505", "3218", "3513", "2877", "3624"],
+      "segment_durations_minutes": [6, 6, 5, 6, 5]
+    },
+    {
+      "route_id": "DEMO-51",
+      "route_name": "CIDCO Bus Stand → Mukundwadi → Airport → Chikalthana",
+      "direction": "FORWARD",
+      "frequency_minutes": 25,
+      "first_departure": "06:45",
+      "last_departure": "21:20",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["2938", "2873", "3231", "2983", "2844", "2929"],
+      "segment_durations_minutes": [3, 4, 5, 4, 6]
+    },
+    {
+      "route_id": "DEMO-52",
+      "route_name": "Chikalthana → Airport → Mukundwadi → CIDCO Bus Stand",
+      "direction": "REVERSE",
+      "frequency_minutes": 25,
+      "first_departure": "07:00",
+      "last_departure": "21:35",
+      "operating_days": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+      "operating_days_label": "Monday–Sunday",
+      "stop_external_ids": ["2929", "2844", "2983", "3231", "2873", "2938"],
+      "segment_durations_minutes": [6, 4, 5, 4, 3]
+    }
+  ]
+}

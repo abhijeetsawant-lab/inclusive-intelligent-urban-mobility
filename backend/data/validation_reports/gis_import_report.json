@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-12-30T07:53:03.948103+00:00",
+  "city": "Chhatrapati Sambhajinagar",
+  "operational_mode": "GIS_PILOT_DEMONSTRATION",
+  "bus_stops": {
+    "source_file": "C:\\Users\\Abhijeet\\Downloads\\INCLUSIVE-URBAN-MOBILITY\\backend\\data\\raw\\bus_stops.geojson",
+    "total_features": 994,
+    "inserted": 0,
+    "updated": 0,
+    "rejected_count": 1,
+    "rejected_records": [
+      {
+        "feature_index": 825,
+        "fid": 826,
+        "bus_stop_id": 3660,
+        "name": "JAKAT NAKA",
+        "reason": "Null or non-object geometry"
+      }
+    ],
+    "total_in_database": 993
+  },
+  "bus_shelters": {
+    "source_file": "C:\\Users\\Abhijeet\\Downloads\\INCLUSIVE-URBAN-MOBILITY\\backend\\data\\raw\\bus_shelters.geojson",
+    "total_features": 99,
+    "inserted": 0,
+    "updated": 0,
+    "rejected_count": 2,
+    "rejected_records": [
+      {
+        "feature_index": 55,
+        "fid": 56,
+        "sr_no": 0,
+        "name": "",
+        "reason": "Null or non-object geometry"
+      },
+      {
+        "feature_index": 90,
+        "fid": 91,
+        "sr_no": 0,
+        "name": "",
+        "reason": "Null or non-object geometry"
+      }
+    ],
+    "total_in_database": 97
+  },
+  "shelter_matching": {
+    "matching_method": "HAVERSINE_NEAREST_STOP",
+    "matching_threshold_meters": 100.0,
+    "matched_shelters_count": 91,
+    "matched_within_50m_count": 77,
+    "distinct_stops_with_shelter_count": 84,
+    "unmatched_shelters_count": 6,
+    "unmatched_shelters": [
+      {
+        "external_shelter_id": "SH_FID_35",
+        "name": "Sathe Chowk (Nehru garden)",
+        "nearest_stop_distance_m": 124.5,
+        "nearest_stop_name": "SATHE CHOWK"
+      },
+      {
+        "external_shelter_id": "SH_FID_44",
+        "name": "Shahanoor Miya - Darga Dmart",
+        "nearest_stop_distance_m": 132.6,
+        "nearest_stop_name": "SHAHANOOR MIYA DARGA"
+      },
+      {
+        "external_shelter_id": "SH_FID_51",
+        "name": "Opp. SSC Board - Towards Osmanpura",
+        "nearest_stop_distance_m": 120.1,
+        "nearest_stop_name": "SSC BOARD"
+      },
+      {
+        "external_shelter_id": "SH_FID_53",
+        "name": "Rang mandir",
+        "nearest_stop_distance_m": 199.2,
+        "nearest_stop_name": "GOPAL TEA"
+      },
+      {
+        "external_shelter_id": "SH_FID_88",
+        "name": "Itkheda T point",
+        "nearest_stop_distance_m": 200.4,
+        "nearest_stop_name": "BEST PRICE"
+      },
+      {
+        "external_shelter_id": "SH_FID_99",
+        "name": "Prozone mall",
+        "nearest_stop_distance_m": 454.0,
+        "nearest_stop_name": "API CORNER"
+      }
+    ],
+    "accessibility_policy": "Matched shelters record ONLY stop-level 'shelter=VERIFIED_AVAILABLE'. Wheelchair access, ramps, seating, step-free access, tactile paving, and vehicle accessibility remain strictly UNKNOWN."
+  },
+  "pilot_corridor": {
+    "code": "PILOT_MILL_CORNER_UNIVERSITY",
+    "name": "Mill Corner → University Gate (Candidate GIS Pilot)",
+    "mode": "GIS_PILOT_DEMONSTRATION",
+    "route_membership_status": "UNVERIFIED",
+    "candidate_stops_linked": 6,
+    "verified_routes_created": 0
+  }
+}

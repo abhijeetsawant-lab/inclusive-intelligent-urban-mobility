@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-30T06:35:47.921469+00:00",
+  "processed_dir": "C:\\Users\\Abhijeet\\Downloads\\INCLUSIVE-URBAN-MOBILITY\\backend\\data\\processed",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "stops.csv contains 0 rows (waiting for verified corridor data).",
+    "routes.csv contains 0 rows (waiting for verified route data)."
+  ],
+  "file_stats": {
+    "stops.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "routes.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "route_stops.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "route_segments.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "schedules.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "fare_rules.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "accessibility.csv": {
+      "exists": true,
+      "rows": 0
+    },
+    "sources_metadata.json": {
+      "exists": true,
+      "count": 0
+    }
+  }
+}

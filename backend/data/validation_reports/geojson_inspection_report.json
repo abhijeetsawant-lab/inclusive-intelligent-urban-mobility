@@ -1,0 +1,7371 @@
+{
+  "generated_at_utc": "2026-12-30T07:29:43.659577+00:00",
+  "city": "Chhatrapati Sambhajinagar",
+  "disclaimer": "GIS bus stop and shelter coordinates do NOT establish operating bus routes, stop sequences, timetables, fares, or wheelchair accessibility. Separate verification is mandatory before operational import.",
+  "bus_stops": {
+    "dataset_role": "bus_stops",
+    "file_path": "C:\\Users\\Abhijeet\\Downloads\\INCLUSIVE-URBAN-MOBILITY\\backend\\data\\raw\\bus_stops.geojson",
+    "exists": true,
+    "valid_geojson": true,
+    "total_features": 994,
+    "valid_coordinate_features": 993,
+    "malformed_coordinates": [
+      {
+        "feature_index": 825,
+        "id": 826,
+        "name": "JAKAT NAKA",
+        "error": "Missing or non-object geometry"
+      }
+    ],
+    "missing_properties_count": 0,
+    "outside_city_bbox": [
+      {
+        "feature_index": 128,
+        "id": 129,
+        "name": "DARGA",
+        "lat": 20.0516758,
+        "lon": 75.4018784
+      },
+      {
+        "feature_index": 129,
+        "id": 130,
+        "name": "DARGA",
+        "lat": 20.0516605,
+        "lon": 75.4020081
+      },
+      {
+        "feature_index": 203,
+        "id": 204,
+        "name": "GOVERNMENT HOSPITAL",
+        "lat": 20.0806103,
+        "lon": 75.4145508
+      },
+      {
+        "feature_index": 204,
+        "id": 205,
+        "name": "GOVERNMENT HOSPITAL",
+        "lat": 20.0804462,
+        "lon": 75.4147263
+      },
+      {
+        "feature_index": 313,
+        "id": 314,
+        "name": "KHULTABAD FATA",
+        "lat": 20.086195,
+        "lon": 75.4181976
+      },
+      {
+        "feature_index": 314,
+        "id": 315,
+        "name": "KHULTABAD FATA",
+        "lat": 20.0860615,
+        "lon": 75.4182968
+      },
+      {
+        "feature_index": 440,
+        "id": 441,
+        "name": "PHULAMBRI",
+        "lat": 20.0881939,
+        "lon": 75.420929
+      },
+      {
+        "feature_index": 645,
+        "id": 646,
+        "name": "WIDA FATA",
+        "lat": 20.0584125,
+        "lon": 75.4043884
+      },
+      {
+        "feature_index": 646,
+        "id": 647,
+        "name": "WIDA FATA",
+        "lat": 20.058321,
+        "lon": 75.404602
+      }
+    ],
+    "duplicate_ids": [],
+    "duplicate_coordinates": [
+      {
+        "latitude": 19.846458,
+        "longitude": 75.264992,
+        "feature_indices": [
+          2,
+          660
+        ]
+      },
+      {
+        "latitude": 20.010893,
+        "longitude": 75.196373,
+        "feature_indices": [
+          65,
+          705
+        ]
+      },
+      {
+        "latitude": 19.746067,
+        "longitude": 75.292046,
+        "feature_indices": [
+          466,
+          804
+        ]
+      },
+      {
+        "latitude": 19.746174,
+        "longitude": 75.292213,
+        "feature_indices": [
+          467,
+          805
+        ]
+      },
+      {
+        "latitude": 19.863361,
+        "longitude": 75.315964,
+        "feature_indices": [
+          634,
+          635
+        ]
+      },
+      {
+        "latitude": 19.876198,
+        "longitude": 75.307075,
+        "feature_indices": [
+          856,
+          867
+        ]
+      },
+      {
+        "latitude": 19.859222,
+        "longitude": 75.218201,
+        "feature_indices": [
+          860,
+          861
+        ]
+      },
+      {
+        "latitude": 19.892262,
+        "longitude": 75.380493,
+        "feature_indices": [
+          866,
+          908
+        ]
+      },
+      {
+        "latitude": 19.892065,
+        "longitude": 75.380051,
+        "feature_indices": [
+          870,
+          909
+        ]
+      },
+      {
+        "latitude": 19.887878,
+        "longitude": 75.343597,
+        "feature_indices": [
+          871,
+          905
+        ]
+      },
+      {
+        "latitude": 19.887936,
+        "longitude": 75.35228,
+        "feature_indices": [
+          872,
+          906
+        ]
+      },
+      {
+        "latitude": 19.887804,
+        "longitude": 75.351967,
+        "feature_indices": [
+          877,
+          903
+        ]
+      },
+      {
+        "latitude": 19.888016,
+        "longitude": 75.34359,
+        "feature_indices": [
+          878,
+          904
+        ]
+      },
+      {
+        "latitude": 19.955854,
+        "longitude": 75.286194,
+        "feature_indices": [
+          886,
+          887
+        ]
+      }
+    ],
+    "property_keys": {
+      "FID": 994,
+      "Bus_Stop_N": 994,
+      "BusStopID": 994,
+      "Lat": 994,
+      "Long": 994
+    },
+    "named_features_count": 994,
+    "unnamed_features_count": 0,
+    "sample_names": [
+      "A S CLUB",
+      "AABHUSHAN PARK",
+      "AANAND GATE",
+      "AAPWADI",
+      "ABDI MANDI",
+      "ABDILMANDI (GANPATI MANDIR)",
+      "ABDIMANDI (GANPATI MANDIR)",
+      "AE",
+      "AGRASEN CHOWK",
+      "AIRPORT CIKHALTHANA",
+      "AJEET SEED",
+      "AJINKYATARA NURSERY",
+      "AKAR AUTO",
+      "AKASHWANI",
+      "ALANA CO/ BROOK BOND",
+      "ALPHANSO SCHOOL",
+      "AMARPREET HOTEL",
+      "AMBEDKAR CHOWK",
+      "AMBEDKAR CHOWK KARMAD",
+      "AMBEDKAR NAGAR",
+      "AMC BORDER",
+      "AMKHAS MAIDAN",
+      "AMRAPALI BUDHAVIHAR",
+      "ANAND ASHRAM",
+      "ANAND CHOWK",
+      "ANJALI TALKIES",
+      "API CORNER",
+      "ASIAD COLONY",
+      "AURANGABAD CAVES ( RIGHT )",
+      "AURANGABAD LENI",
+      "AURANGPURA",
+      "AURIC POINT",
+      "AVISHKAR COLONY",
+      "AYODHYA NAGARI",
+      "AYYAPA MANDIR",
+      "AZAD CHOWK",
+      "B G FASTING WING / VIGLVA PAPER MILL",
+      "BABA PETROL PUMB TURN",
+      "BABA PETROL PUMP",
+      "BAJAJ AUTO",
+      "BAJAJ HOSPITAL",
+      "BAJAJ NAGAR",
+      "BAJRANG CHOWK",
+      "BALAPUR PHATA",
+      "BALIRAM PATIL SCHOOL",
+      "BAMBAT NAGAR/MADHUBAN HOTEL",
+      "BARALE HOSPITAL",
+      "BARAPULLA GATE",
+      "BEGUMPURA",
+      "BEST PRICE"
+    ],
+    "errors": []
+  },
+  "bus_shelters": {
+    "dataset_role": "bus_shelters",
+    "file_path": "C:\\Users\\Abhijeet\\Downloads\\INCLUSIVE-URBAN-MOBILITY\\backend\\data\\raw\\bus_shelters.geojson",
+    "exists": true,
+    "valid_geojson": true,
+    "total_features": 99,
+    "valid_coordinate_features": 97,
+    "malformed_coordinates": [
+      {
+        "feature_index": 55,
+        "id": 56,
+        "name": null,
+        "error": "Missing or non-object geometry"
+      },
+      {
+        "feature_index": 90,
+        "id": 91,
+        "name": null,
+        "error": "Missing or non-object geometry"
+      }
+    ],
+    "missing_properties_count": 0,
+    "outside_city_bbox": [],
+    "duplicate_ids": [],
+    "duplicate_coordinates": [],
+    "property_keys": {
+      "FID": 99,
+      "Sr_No_": 99,
+      "Lat": 99,
+      "Long": 99,
+      "Stop_Name": 97,
+      "Foundation": 97,
+      "Shelter": 97,
+      "Mupi_1": 11,
+      "Mupi_2": 6,
+      "Mupi_3": 6,
+      "Mupi_4": 5
+    },
+    "named_features_count": 97,
+    "unnamed_features_count": 2,
+    "sample_names": [
+      "API Corner  - Towards Airport",
+      "Aam khas maidan Opp. cancer",
+      "Agrasen Chowk - Ambassador hotel",
+      "Agrasen Chowk - Jaihind Store",
+      "Akashwani",
+      "Ambedkar Chowk - towards Harsul (Jalgaon Road)",
+      "Aurangpura - LHS",
+      "Aurangpura - Opp Amba Apsara",
+      "Aurangpura - RHS",
+      "Aurangpura - SB Collage - 1",
+      "Aurangpura - SB Collage - 2",
+      "Baba Petrol Pump - Madhu Wine",
+      "Baba Petrol Pump 1",
+      "Baba Petrol Pump 2",
+      "Chawni passport office",
+      "Cidco Chowk -1 - MCN - Towards Prozon",
+      "Cidco Chowk -2- (Manjeet Cottons) - Towards 7 Hills",
+      "Collector office gate",
+      "Deogiri College",
+      "Dhoot Hospital",
+      "District Court",
+      "Doodh Dairy - Towards Amarpreet Sq",
+      "Ghati Disctrict Hospital - Towards Cikalthana",
+      "Godavari patbandhra",
+      "Gopal Tea",
+      "Govt. Cancer Hospital",
+      "Govt. Polytechnic college",
+      "Hanuman Nagar - Water Tank",
+      "Harsul Gaon - Towards Cidco",
+      "Harsul T-Point - Towards CIDCO",
+      "Harsul T-Point - Towards Collector office",
+      "Harsul power house",
+      "High Court - Towards 7 Hills",
+      "Holycross school",
+      "Hotel Panchwati",
+      "Itkheda T point",
+      "Itkheda opp best price",
+      "Jaiswal Hall - Towards CIDCO Sq",
+      "Jaiswal Hall - Towards Harsul ( Opp Pyasa Wine )",
+      "Janki hotel Shivaji Nagar",
+      "Jawaharnagar Police Station",
+      "Jay Tower - Towards Osmanpura Sq",
+      "Jogging park Rly road",
+      "Kotla Colony - towards Baba",
+      "Kotla Colony - towards KC",
+      "Krantichowk beside Kabrastan",
+      "Krantichowk beside flag",
+      "LIC office baba",
+      "Lemon tree hotel",
+      "Maulana Azad College"
+    ],
+    "errors": []
+  },
+  "spatial_shelter_matches_count": 104,
+  "spatial_shelter_matches_sample": [
+    {
+      "stop_external_id": "9",
+      "stop_name": "AGRASEN CHOWK",
+      "shelter_external_id": "57",
+      "shelter_name": "Opp Ambassador Hotel - Towards High Court",
+      "distance_meters": 10.8,
+      "shelter_properties": {
+        "FID": 57,
+        "Sr_No_": 57,
+        "Stop_Name": "Opp Ambassador Hotel - Towards High Court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874769,
+        "Long": 75.3613
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "10",
+      "stop_name": "AGRASEN CHOWK",
+      "shelter_external_id": "57",
+      "shelter_name": "Opp Ambassador Hotel - Towards High Court",
+      "distance_meters": 3.5,
+      "shelter_properties": {
+        "FID": 57,
+        "Sr_No_": 57,
+        "Stop_Name": "Opp Ambassador Hotel - Towards High Court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874769,
+        "Long": 75.3613
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "39",
+      "stop_name": "ZILLA PARISHAD",
+      "shelter_external_id": "9",
+      "shelter_name": "Aurangpura - Opp Amba Apsara",
+      "distance_meters": 13.9,
+      "shelter_properties": {
+        "FID": 9,
+        "Sr_No_": 9,
+        "Stop_Name": "Aurangpura - Opp Amba Apsara",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.884725,
+        "Long": 75.325856
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "40",
+      "stop_name": "API CORNER",
+      "shelter_external_id": "22",
+      "shelter_name": "API Corner  - Towards Airport",
+      "distance_meters": 15.2,
+      "shelter_properties": {
+        "FID": 22,
+        "Sr_No_": 22,
+        "Stop_Name": "API Corner  - Towards Airport",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.873497,
+        "Long": 75.370632
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "44",
+      "stop_name": "AURANGPURA",
+      "shelter_external_id": "8",
+      "shelter_name": "Aurangpura - LHS",
+      "distance_meters": 10.6,
+      "shelter_properties": {
+        "FID": 8,
+        "Sr_No_": 8,
+        "Stop_Name": "Aurangpura - LHS",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.882942,
+        "Long": 75.326087
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "50",
+      "stop_name": "BABA PETROL PUMP",
+      "shelter_external_id": "4",
+      "shelter_name": "Baba Petrol Pump 1",
+      "distance_meters": 45.5,
+      "shelter_properties": {
+        "FID": 4,
+        "Sr_No_": 4,
+        "Stop_Name": "Baba Petrol Pump 1",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.873803,
+        "Long": 75.316149
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "51",
+      "stop_name": "BABA PETROL PUMP",
+      "shelter_external_id": "4",
+      "shelter_name": "Baba Petrol Pump 1",
+      "distance_meters": 15.3,
+      "shelter_properties": {
+        "FID": 4,
+        "Sr_No_": 4,
+        "Stop_Name": "Baba Petrol Pump 1",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.873803,
+        "Long": 75.316149
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "62",
+      "stop_name": "BEST PRICE",
+      "shelter_external_id": "89",
+      "shelter_name": "Itkheda opp best price",
+      "distance_meters": 18.7,
+      "shelter_properties": {
+        "FID": 89,
+        "Sr_No_": 89,
+        "Stop_Name": "Itkheda opp best price",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.849942,
+        "Long": 75.298237
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "106",
+      "stop_name": "CIDCO CHOWK",
+      "shelter_external_id": "21",
+      "shelter_name": "Cidco Chowk -2- (Manjeet Cottons) - Towards 7 Hills",
+      "distance_meters": 19.2,
+      "shelter_properties": {
+        "FID": 21,
+        "Sr_No_": 21,
+        "Stop_Name": "Cidco Chowk -2- (Manjeet Cottons) - Towards 7 Hills",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874006,
+        "Long": 75.365849
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "108",
+      "stop_name": "CIDCO CHOWK",
+      "shelter_external_id": "20",
+      "shelter_name": "Cidco Chowk -1 - MCN - Towards Prozon",
+      "distance_meters": 9.2,
+      "shelter_properties": {
+        "FID": 20,
+        "Sr_No_": 20,
+        "Stop_Name": "Cidco Chowk -1 - MCN - Towards Prozon",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874097,
+        "Long": 75.367383
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "109",
+      "stop_name": "CIDCO CHOWK",
+      "shelter_external_id": "20",
+      "shelter_name": "Cidco Chowk -1 - MCN - Towards Prozon",
+      "distance_meters": 25.8,
+      "shelter_properties": {
+        "FID": 20,
+        "Sr_No_": 20,
+        "Stop_Name": "Cidco Chowk -1 - MCN - Towards Prozon",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874097,
+        "Long": 75.367383
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "125",
+      "stop_name": "SATHE CHOWK",
+      "shelter_external_id": "77",
+      "shelter_name": "Opp. Shivaji museum",
+      "distance_meters": 15.5,
+      "shelter_properties": {
+        "FID": 77,
+        "Sr_No_": 77,
+        "Stop_Name": "Opp. Shivaji museum",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.894171,
+        "Long": 75.336425
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "126",
+      "stop_name": "COLLECTOR OFFICE",
+      "shelter_external_id": "60",
+      "shelter_name": "Collector office gate",
+      "distance_meters": 2.8,
+      "shelter_properties": {
+        "FID": 60,
+        "Sr_No_": 60,
+        "Stop_Name": "Collector office gate",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.89349,
+        "Long": 75.338719
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "131",
+      "stop_name": "DARGA",
+      "shelter_external_id": "45",
+      "shelter_name": "Shahanoor Miya Darga to Calda",
+      "distance_meters": 43.4,
+      "shelter_properties": {
+        "FID": 45,
+        "Sr_No_": 45,
+        "Stop_Name": "Shahanoor Miya Darga to Calda",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.858698,
+        "Long": 75.334558
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "132",
+      "stop_name": "DARGA",
+      "shelter_external_id": "45",
+      "shelter_name": "Shahanoor Miya Darga to Calda",
+      "distance_meters": 9.6,
+      "shelter_properties": {
+        "FID": 45,
+        "Sr_No_": 45,
+        "Stop_Name": "Shahanoor Miya Darga to Calda",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.858698,
+        "Long": 75.334558
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "142",
+      "stop_name": "DEOGIRI COLLEGE",
+      "shelter_external_id": "49",
+      "shelter_name": "Deogiri College",
+      "distance_meters": 10.5,
+      "shelter_properties": {
+        "FID": 49,
+        "Sr_No_": 49,
+        "Stop_Name": "Deogiri College",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.862847,
+        "Long": 75.319327
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "150",
+      "stop_name": "DHOOT HOSPITAL",
+      "shelter_external_id": "72",
+      "shelter_name": "Opp. Dhoot Hospital",
+      "distance_meters": 8.4,
+      "shelter_properties": {
+        "FID": 72,
+        "Sr_No_": 72,
+        "Stop_Name": "Opp. Dhoot Hospital",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.871649,
+        "Long": 75.387277
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "151",
+      "stop_name": "DHOOT HOSPITAL",
+      "shelter_external_id": "71",
+      "shelter_name": "Dhoot Hospital",
+      "distance_meters": 3.1,
+      "shelter_properties": {
+        "FID": 71,
+        "Sr_No_": 71,
+        "Stop_Name": "Dhoot Hospital",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.87148,
+        "Long": 75.387257
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "152",
+      "stop_name": "DISTRICT COURT",
+      "shelter_external_id": "11",
+      "shelter_name": "District Court",
+      "distance_meters": 10.6,
+      "shelter_properties": {
+        "FID": 11,
+        "Sr_No_": 11,
+        "Stop_Name": "District Court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": "removed",
+        "Lat": 19.872624,
+        "Long": 75.320851
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "153",
+      "stop_name": "DISTRICT COURT",
+      "shelter_external_id": "11",
+      "shelter_name": "District Court",
+      "distance_meters": 20.8,
+      "shelter_properties": {
+        "FID": 11,
+        "Sr_No_": 11,
+        "Stop_Name": "District Court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": "removed",
+        "Lat": 19.872624,
+        "Long": 75.320851
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "154",
+      "stop_name": "DISTRICT HOSPITAL CHIKHALTHANA",
+      "shelter_external_id": "73",
+      "shelter_name": "Ghati Disctrict Hospital - Towards Cikalthana",
+      "distance_meters": 15.6,
+      "shelter_properties": {
+        "FID": 73,
+        "Sr_No_": 73,
+        "Stop_Name": "Ghati Disctrict Hospital - Towards Cikalthana",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.868129,
+        "Long": 75.404366
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "155",
+      "stop_name": "DISTRICT HOSPITAL CHIKHALTHANA",
+      "shelter_external_id": "73",
+      "shelter_name": "Ghati Disctrict Hospital - Towards Cikalthana",
+      "distance_meters": 27.9,
+      "shelter_properties": {
+        "FID": 73,
+        "Sr_No_": 73,
+        "Stop_Name": "Ghati Disctrict Hospital - Towards Cikalthana",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.868129,
+        "Long": 75.404366
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "197",
+      "stop_name": "GODAVARI PATBANDHARE",
+      "shelter_external_id": "13",
+      "shelter_name": "Godavari patbandhra",
+      "distance_meters": 6.7,
+      "shelter_properties": {
+        "FID": 13,
+        "Sr_No_": 13,
+        "Stop_Name": "Godavari patbandhra",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": " ",
+        "Lat": 19.875947,
+        "Long": 75.342503
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "198",
+      "stop_name": "GODAVARI PATBANDHARE",
+      "shelter_external_id": "13",
+      "shelter_name": "Godavari patbandhra",
+      "distance_meters": 48.7,
+      "shelter_properties": {
+        "FID": 13,
+        "Sr_No_": 13,
+        "Stop_Name": "Godavari patbandhra",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": " ",
+        "Lat": 19.875947,
+        "Long": 75.342503
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "206",
+      "stop_name": "GOVT POLYTECHNIC COLLEGE",
+      "shelter_external_id": "48",
+      "shelter_name": "Govt. Polytechnic college",
+      "distance_meters": 23.3,
+      "shelter_properties": {
+        "FID": 48,
+        "Sr_No_": 48,
+        "Stop_Name": "Govt. Polytechnic college",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.862543,
+        "Long": 75.323393
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "207",
+      "stop_name": "GOVT POLYTECHNIC COLLEGE",
+      "shelter_external_id": "48",
+      "shelter_name": "Govt. Polytechnic college",
+      "distance_meters": 38.6,
+      "shelter_properties": {
+        "FID": 48,
+        "Sr_No_": 48,
+        "Stop_Name": "Govt. Polytechnic college",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.862543,
+        "Long": 75.323393
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "221",
+      "stop_name": "HANUMAN NAGAR",
+      "shelter_external_id": "82",
+      "shelter_name": "Hanuman Nagar - Water Tank",
+      "distance_meters": 15.8,
+      "shelter_properties": {
+        "FID": 82,
+        "Sr_No_": 82,
+        "Stop_Name": "Hanuman Nagar - Water Tank",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.865942,
+        "Long": 75.361238
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "222",
+      "stop_name": "HANUMAN NAGAR",
+      "shelter_external_id": "83",
+      "shelter_name": "Pundlik Nagar - Opp Water Tank",
+      "distance_meters": 19.1,
+      "shelter_properties": {
+        "FID": 83,
+        "Sr_No_": 83,
+        "Stop_Name": "Pundlik Nagar - Opp Water Tank",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.86576,
+        "Long": 75.361562
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "223",
+      "stop_name": "HARSUL GAON",
+      "shelter_external_id": "75",
+      "shelter_name": "Harsul Gaon - Towards Cidco",
+      "distance_meters": 37.0,
+      "shelter_properties": {
+        "FID": 75,
+        "Sr_No_": 75,
+        "Stop_Name": "Harsul Gaon - Towards Cidco",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.920221,
+        "Long": 75.352634
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "224",
+      "stop_name": "HARSUL GAON",
+      "shelter_external_id": "75",
+      "shelter_name": "Harsul Gaon - Towards Cidco",
+      "distance_meters": 40.6,
+      "shelter_properties": {
+        "FID": 75,
+        "Sr_No_": 75,
+        "Stop_Name": "Harsul Gaon - Towards Cidco",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.920221,
+        "Long": 75.352634
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "230",
+      "stop_name": "HARSUL T POINT/ JALGAON T POINT",
+      "shelter_external_id": "30",
+      "shelter_name": "Harsul T-Point - Towards CIDCO",
+      "distance_meters": 8.5,
+      "shelter_properties": {
+        "FID": 30,
+        "Sr_No_": 30,
+        "Stop_Name": "Harsul T-Point - Towards CIDCO",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.914335,
+        "Long": 75.352654
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "234",
+      "stop_name": "HIGH COURT",
+      "shelter_external_id": "97",
+      "shelter_name": "Opp. High court",
+      "distance_meters": 47.6,
+      "shelter_properties": {
+        "FID": 97,
+        "Sr_No_": 97,
+        "Stop_Name": "Opp. High court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874964,
+        "Long": 75.358477
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "235",
+      "stop_name": "HIGH COURT",
+      "shelter_external_id": "17",
+      "shelter_name": "High Court - Towards 7 Hills",
+      "distance_meters": 8.2,
+      "shelter_properties": {
+        "FID": 17,
+        "Sr_No_": 17,
+        "Stop_Name": "High Court - Towards 7 Hills",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": "y",
+        "Lat": 19.874769,
+        "Long": 75.35946
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "238",
+      "stop_name": "HIMAYAT BAG",
+      "shelter_external_id": "34",
+      "shelter_name": "Rauza Baug- towards colector office",
+      "distance_meters": 6.8,
+      "shelter_properties": {
+        "FID": 34,
+        "Sr_No_": 34,
+        "Stop_Name": "Rauza Baug- towards colector office",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.902519,
+        "Long": 75.340925
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "245",
+      "stop_name": "HOLY CROSS ENGLISH SCHOOL",
+      "shelter_external_id": "92",
+      "shelter_name": "Holycross school",
+      "distance_meters": 38.0,
+      "shelter_properties": {
+        "FID": 92,
+        "Sr_No_": 92,
+        "Stop_Name": "Holycross school",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.87602,
+        "Long": 75.307874
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "246",
+      "stop_name": "HOTEL PANCHAVATI",
+      "shelter_external_id": "67",
+      "shelter_name": "Hotel Panchwati",
+      "distance_meters": 15.7,
+      "shelter_properties": {
+        "FID": 67,
+        "Sr_No_": 67,
+        "Stop_Name": "Hotel Panchwati",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.872873,
+        "Long": 75.313789
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "264",
+      "stop_name": "JAISWAL HALL",
+      "shelter_external_id": "28",
+      "shelter_name": "Jaiswal Hall - Towards Harsul ( Opp Pyasa Wine )",
+      "distance_meters": 45.6,
+      "shelter_properties": {
+        "FID": 28,
+        "Sr_No_": 28,
+        "Stop_Name": "Jaiswal Hall - Towards Harsul ( Opp Pyasa Wine )",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.905027,
+        "Long": 75.356879
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "265",
+      "stop_name": "JAISWAL HALL",
+      "shelter_external_id": "29",
+      "shelter_name": "Jaiswal Hall - Towards CIDCO Sq",
+      "distance_meters": 30.3,
+      "shelter_properties": {
+        "FID": 29,
+        "Sr_No_": 29,
+        "Stop_Name": "Jaiswal Hall - Towards CIDCO Sq",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.90432,
+        "Long": 75.357626
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "269",
+      "stop_name": "JANAKI HOTEL",
+      "shelter_external_id": "96",
+      "shelter_name": "Opp. Janki hotel Shivaji Nagar",
+      "distance_meters": 45.2,
+      "shelter_properties": {
+        "FID": 96,
+        "Sr_No_": 96,
+        "Stop_Name": "Opp. Janki hotel Shivaji Nagar",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.85797,
+        "Long": 75.350036
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "270",
+      "stop_name": "JATWADA T POINT",
+      "shelter_external_id": "66",
+      "shelter_name": "Harsul power house",
+      "distance_meters": 5.1,
+      "shelter_properties": {
+        "FID": 66,
+        "Sr_No_": 66,
+        "Stop_Name": "Harsul power house",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.912727,
+        "Long": 75.349064
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "271",
+      "stop_name": "JAWAHAR NAGAR POLICE STATION",
+      "shelter_external_id": "47",
+      "shelter_name": "Jawaharnagar Police Station",
+      "distance_meters": 14.6,
+      "shelter_properties": {
+        "FID": 47,
+        "Sr_No_": 47,
+        "Stop_Name": "Jawaharnagar Police Station",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.864978,
+        "Long": 75.348662
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "272",
+      "stop_name": "JAWAHAR NAGAR POLICE STATION",
+      "shelter_external_id": "47",
+      "shelter_name": "Jawaharnagar Police Station",
+      "distance_meters": 25.0,
+      "shelter_properties": {
+        "FID": 47,
+        "Sr_No_": 47,
+        "Stop_Name": "Jawaharnagar Police Station",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.864978,
+        "Long": 75.348662
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "324",
+      "stop_name": "KOTLA COLONY",
+      "shelter_external_id": "40",
+      "shelter_name": "Kotla Colony - towards Baba",
+      "distance_meters": 20.4,
+      "shelter_properties": {
+        "FID": 40,
+        "Sr_No_": 40,
+        "Stop_Name": "Kotla Colony - towards Baba",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.872016,
+        "Long": 75.323147
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "325",
+      "stop_name": "KOTLA COLONY",
+      "shelter_external_id": "40",
+      "shelter_name": "Kotla Colony - towards Baba",
+      "distance_meters": 32.9,
+      "shelter_properties": {
+        "FID": 40,
+        "Sr_No_": 40,
+        "Stop_Name": "Kotla Colony - towards Baba",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.872016,
+        "Long": 75.323147
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "332",
+      "stop_name": "LIC OFFICE",
+      "shelter_external_id": "54",
+      "shelter_name": "LIC office baba",
+      "distance_meters": 12.8,
+      "shelter_properties": {
+        "FID": 54,
+        "Sr_No_": 54,
+        "Stop_Name": "LIC office baba",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": "y",
+        "Mupi_2": "y",
+        "Mupi_3": "y",
+        "Mupi_4": "y",
+        "Lat": 19.8734,
+        "Long": 75.317408
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "334",
+      "stop_name": "LOKMAT",
+      "shelter_external_id": "97",
+      "shelter_name": "Opp. High court",
+      "distance_meters": 25.8,
+      "shelter_properties": {
+        "FID": 97,
+        "Sr_No_": 97,
+        "Stop_Name": "Opp. High court",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.874964,
+        "Long": 75.358477
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "367",
+      "stop_name": "MAULANA AZAD COLLEGE",
+      "shelter_external_id": "76",
+      "shelter_name": "Maulana Azad College opp",
+      "distance_meters": 3.9,
+      "shelter_properties": {
+        "FID": 76,
+        "Sr_No_": 76,
+        "Stop_Name": "Maulana Azad College opp",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.907537,
+        "Long": 75.344205
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "368",
+      "stop_name": "MAULANA AZAD COLLEGE",
+      "shelter_external_id": "32",
+      "shelter_name": "Maulana Azad College",
+      "distance_meters": 6.8,
+      "shelter_properties": {
+        "FID": 32,
+        "Sr_No_": 32,
+        "Stop_Name": "Maulana Azad College",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.906565,
+        "Long": 75.343645
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "397",
+      "stop_name": "MUKUNDWADI PVR",
+      "shelter_external_id": "24",
+      "shelter_name": "Opp. PVR/Mukundwadi",
+      "distance_meters": 2.4,
+      "shelter_properties": {
+        "FID": 24,
+        "Sr_No_": 24,
+        "Stop_Name": "Opp. PVR/Mukundwadi",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.872233,
+        "Long": 75.377685
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    },
+    {
+      "stop_external_id": "398",
+      "stop_name": "MUKUNDWADI PVR",
+      "shelter_external_id": "23",
+      "shelter_name": "PVR/Mukundwadi",
+      "distance_meters": 16.7,
+      "shelter_properties": {
+        "FID": 23,
+        "Sr_No_": 23,
+        "Stop_Name": "PVR/Mukundwadi",
+        "Foundation": "y",
+        "Shelter": "y",
+        "Mupi_1": " ",
+        "Mupi_2": " ",
+        "Mupi_3": " ",
+        "Mupi_4": " ",
+        "Lat": 19.87245,
+        "Long": 75.377167
+      },
+      "note": "Spatial proximity only; requires verification and does NOT prove wheelchair accessibility."
+    }
+  ],
+  "named_stops_catalog": [
+    {
+      "external_id": "1",
+      "name": "Terminal",
+      "latitude": 19.8721867,
+      "longitude": 75.3220367
+    },
+    {
+      "external_id": "2",
+      "name": "Depostop",
+      "latitude": 19.8677845,
+      "longitude": 75.3203888
+    },
+    {
+      "external_id": "3",
+      "name": "A S CLUB",
+      "latitude": 19.8464584,
+      "longitude": 75.2649918
+    },
+    {
+      "external_id": "4",
+      "name": "A S CLUB",
+      "latitude": 19.847208,
+      "longitude": 75.2659378
+    },
+    {
+      "external_id": "5",
+      "name": "AABHUSHAN PARK",
+      "latitude": 19.8405514,
+      "longitude": 75.3554535
+    },
+    {
+      "external_id": "6",
+      "name": "AABHUSHAN PARK",
+      "latitude": 19.8400936,
+      "longitude": 75.3555679
+    },
+    {
+      "external_id": "7",
+      "name": "ABDI MANDI",
+      "latitude": 19.9365635,
+      "longitude": 75.2264328
+    },
+    {
+      "external_id": "8",
+      "name": "ABDI MANDI",
+      "latitude": 19.9367161,
+      "longitude": 75.226532
+    },
+    {
+      "external_id": "9",
+      "name": "AGRASEN CHOWK",
+      "latitude": 19.874855,
+      "longitude": 75.3612518
+    },
+    {
+      "external_id": "10",
+      "name": "AGRASEN CHOWK",
+      "latitude": 19.8747444,
+      "longitude": 75.3613205
+    },
+    {
+      "external_id": "11",
+      "name": "AIRPORT CIKHALTHANA",
+      "latitude": 19.8696346,
+      "longitude": 75.3947449
+    },
+    {
+      "external_id": "12",
+      "name": "AIRPORT CIKHALTHANA",
+      "latitude": 19.8693714,
+      "longitude": 75.3970871
+    },
+    {
+      "external_id": "13",
+      "name": "AJEET SEED",
+      "latitude": 19.7541981,
+      "longitude": 75.2891083
+    },
+    {
+      "external_id": "14",
+      "name": "AJEET SEED",
+      "latitude": 19.7641964,
+      "longitude": 75.289299
+    },
+    {
+      "external_id": "15",
+      "name": "AKAR AUTO",
+      "latitude": 19.7723637,
+      "longitude": 75.2908325
+    },
+    {
+      "external_id": "16",
+      "name": "AKAR AUTO",
+      "latitude": 19.7723103,
+      "longitude": 75.2909393
+    },
+    {
+      "external_id": "17",
+      "name": "AKASHWANI",
+      "latitude": 19.8761997,
+      "longitude": 75.3447418
+    },
+    {
+      "external_id": "18",
+      "name": "AKASHWANI",
+      "latitude": 19.8765221,
+      "longitude": 75.3451996
+    },
+    {
+      "external_id": "19",
+      "name": "ALANA CO/ BROOK BOND",
+      "latitude": 19.7753334,
+      "longitude": 75.2911453
+    },
+    {
+      "external_id": "20",
+      "name": "ALANA CO/ BROOK BOND",
+      "latitude": 19.7752953,
+      "longitude": 75.291275
+    },
+    {
+      "external_id": "21",
+      "name": "ALPHANSO SCHOOL",
+      "latitude": 19.8439293,
+      "longitude": 75.23069
+    },
+    {
+      "external_id": "22",
+      "name": "ALPHANSO SCHOOL",
+      "latitude": 19.84371,
+      "longitude": 75.2302628
+    },
+    {
+      "external_id": "23",
+      "name": "AMARPREET HOTEL",
+      "latitude": 19.8747139,
+      "longitude": 75.3341675
+    },
+    {
+      "external_id": "24",
+      "name": "AMBEDKAR CHOWK",
+      "latitude": 19.89785,
+      "longitude": 75.3625336
+    },
+    {
+      "external_id": "25",
+      "name": "AMBEDKAR CHOWK",
+      "latitude": 19.8979435,
+      "longitude": 75.3627014
+    },
+    {
+      "external_id": "26",
+      "name": "AMBEDKAR CHOWK KARMAD",
+      "latitude": 19.8674564,
+      "longitude": 75.540657
+    },
+    {
+      "external_id": "27",
+      "name": "AMBEDKAR CHOWK KARMAD",
+      "latitude": 19.8672695,
+      "longitude": 75.5405884
+    },
+    {
+      "external_id": "28",
+      "name": "AMBEDKAR NAGAR",
+      "latitude": 19.896122,
+      "longitude": 75.3638992
+    },
+    {
+      "external_id": "29",
+      "name": "AMBEDKAR NAGAR",
+      "latitude": 19.8961868,
+      "longitude": 75.3641205
+    },
+    {
+      "external_id": "30",
+      "name": "AMC BORDER",
+      "latitude": 19.8024883,
+      "longitude": 75.2890778
+    },
+    {
+      "external_id": "31",
+      "name": "AMC BORDER",
+      "latitude": 19.8025017,
+      "longitude": 75.2892837
+    },
+    {
+      "external_id": "32",
+      "name": "AMKHAS MAIDAN",
+      "latitude": 19.8923721,
+      "longitude": 75.3275375
+    },
+    {
+      "external_id": "33",
+      "name": "AMRAPALI BUDHAVIHAR",
+      "latitude": 19.8427391,
+      "longitude": 75.235878
+    },
+    {
+      "external_id": "34",
+      "name": "AMRAPALI BUDHAVIHAR",
+      "latitude": 19.8426914,
+      "longitude": 75.2358093
+    },
+    {
+      "external_id": "35",
+      "name": "ANAND ASHRAM",
+      "latitude": 19.8228607,
+      "longitude": 75.2797775
+    },
+    {
+      "external_id": "36",
+      "name": "ANAND CHOWK",
+      "latitude": 19.8624039,
+      "longitude": 75.3247528
+    },
+    {
+      "external_id": "37",
+      "name": "ANAND CHOWK",
+      "latitude": 19.8622322,
+      "longitude": 75.3244019
+    },
+    {
+      "external_id": "38",
+      "name": "ANJALI TALKIES",
+      "latitude": 19.8843517,
+      "longitude": 75.322731
+    },
+    {
+      "external_id": "39",
+      "name": "ZILLA PARISHAD",
+      "latitude": 19.8848457,
+      "longitude": 75.3258209
+    },
+    {
+      "external_id": "40",
+      "name": "API CORNER",
+      "latitude": 19.8735657,
+      "longitude": 75.3705063
+    },
+    {
+      "external_id": "41",
+      "name": "API CORNER",
+      "latitude": 19.8733997,
+      "longitude": 75.3699188
+    },
+    {
+      "external_id": "42",
+      "name": "ASIAD COLONY",
+      "latitude": 19.8486176,
+      "longitude": 75.3707428
+    },
+    {
+      "external_id": "43",
+      "name": "ASIAD COLONY",
+      "latitude": 19.8487358,
+      "longitude": 75.3707199
+    },
+    {
+      "external_id": "44",
+      "name": "AURANGPURA",
+      "latitude": 19.8829002,
+      "longitude": 75.3259964
+    },
+    {
+      "external_id": "45",
+      "name": "AYYAPA MANDIR",
+      "latitude": 19.8497162,
+      "longitude": 75.3468552
+    },
+    {
+      "external_id": "46",
+      "name": "AYYAPA MANDIR",
+      "latitude": 19.8499737,
+      "longitude": 75.3466263
+    },
+    {
+      "external_id": "47",
+      "name": "B G FASTING WING / VIGLVA PAPER MILL",
+      "latitude": 19.7348442,
+      "longitude": 75.2947311
+    },
+    {
+      "external_id": "48",
+      "name": "B G FASTING WING / VIGLVA PAPER MILL",
+      "latitude": 19.7348137,
+      "longitude": 75.2948608
+    },
+    {
+      "external_id": "49",
+      "name": "BABA PETROL PUMP",
+      "latitude": 19.8734188,
+      "longitude": 75.3153839
+    },
+    {
+      "external_id": "50",
+      "name": "BABA PETROL PUMP",
+      "latitude": 19.8738708,
+      "longitude": 75.3157196
+    },
+    {
+      "external_id": "51",
+      "name": "BABA PETROL PUMP",
+      "latitude": 19.8736687,
+      "longitude": 75.3161163
+    },
+    {
+      "external_id": "52",
+      "name": "BAJAJ AUTO",
+      "latitude": 19.8185864,
+      "longitude": 75.2411499
+    },
+    {
+      "external_id": "53",
+      "name": "BAJAJ AUTO",
+      "latitude": 19.8183518,
+      "longitude": 75.240715
+    },
+    {
+      "external_id": "54",
+      "name": "BAJAJ HOSPITAL",
+      "latitude": 19.8528137,
+      "longitude": 75.314949
+    },
+    {
+      "external_id": "55",
+      "name": "BAJAJ HOSPITAL",
+      "latitude": 19.8527317,
+      "longitude": 75.3146896
+    },
+    {
+      "external_id": "56",
+      "name": "BAJAJ NAGAR",
+      "latitude": 19.8444805,
+      "longitude": 75.2277222
+    },
+    {
+      "external_id": "57",
+      "name": "BAJAJ NAGAR",
+      "latitude": 19.8445129,
+      "longitude": 75.2276916
+    },
+    {
+      "external_id": "58",
+      "name": "BALAPUR PHATA",
+      "latitude": 19.8471642,
+      "longitude": 75.3784332
+    },
+    {
+      "external_id": "59",
+      "name": "BALAPUR PHATA",
+      "latitude": 19.8472862,
+      "longitude": 75.3785706
+    },
+    {
+      "external_id": "60",
+      "name": "BARALE HOSPITAL",
+      "latitude": 19.8357315,
+      "longitude": 75.2920837
+    },
+    {
+      "external_id": "61",
+      "name": "BARALE HOSPITAL",
+      "latitude": 19.8355808,
+      "longitude": 75.2922058
+    },
+    {
+      "external_id": "62",
+      "name": "BEST PRICE",
+      "latitude": 19.8500538,
+      "longitude": 75.2983704
+    },
+    {
+      "external_id": "63",
+      "name": "BEST PRICE",
+      "latitude": 19.8501549,
+      "longitude": 75.2987366
+    },
+    {
+      "external_id": "64",
+      "name": "BG LI-IN INDUSTRIES/ WIPRO",
+      "latitude": 19.8374882,
+      "longitude": 75.2005768
+    },
+    {
+      "external_id": "65",
+      "name": "BG LI-IN INDUSTRIES/ WIPRO",
+      "latitude": 19.8375702,
+      "longitude": 75.2004242
+    },
+    {
+      "external_id": "66",
+      "name": "BHADRA MARUTI BUS STAND",
+      "latitude": 20.0108929,
+      "longitude": 75.196373
+    },
+    {
+      "external_id": "67",
+      "name": "BHADRA PETROL PUMP/GARDE COMPLEX",
+      "latitude": 19.8623619,
+      "longitude": 75.4396973
+    },
+    {
+      "external_id": "68",
+      "name": "BHADRA PETROL PUMP/GARDE COMPLEX",
+      "latitude": 19.8625736,
+      "longitude": 75.4397049
+    },
+    {
+      "external_id": "69",
+      "name": "BHARAT NAGAR",
+      "latitude": 19.8547669,
+      "longitude": 75.3508682
+    },
+    {
+      "external_id": "70",
+      "name": "BHARAT NAGAR",
+      "latitude": 19.8547783,
+      "longitude": 75.3511276
+    },
+    {
+      "external_id": "71",
+      "name": "BHARAT PETROL PUMP",
+      "latitude": 19.8663006,
+      "longitude": 75.5327683
+    },
+    {
+      "external_id": "72",
+      "name": "BHARAT PETROL PUMP",
+      "latitude": 19.8667126,
+      "longitude": 75.5330963
+    },
+    {
+      "external_id": "73",
+      "name": "BIDKIN BUS STAND",
+      "latitude": 19.7039967,
+      "longitude": 75.2997131
+    },
+    {
+      "external_id": "74",
+      "name": "BILDHA FATA",
+      "latitude": 20.0442104,
+      "longitude": 75.3994751
+    },
+    {
+      "external_id": "75",
+      "name": "BILDHA FATA",
+      "latitude": 20.0441475,
+      "longitude": 75.3996429
+    },
+    {
+      "external_id": "76",
+      "name": "CADA OFFICE",
+      "latitude": 19.8709259,
+      "longitude": 75.3518524
+    },
+    {
+      "external_id": "77",
+      "name": "CADA OFFICE",
+      "latitude": 19.8713493,
+      "longitude": 75.3518066
+    },
+    {
+      "external_id": "78",
+      "name": "CAMBRIDGE SCHOOL",
+      "latitude": 19.863184,
+      "longitude": 75.4321289
+    },
+    {
+      "external_id": "79",
+      "name": "CAMBRIDGE SCHOOL",
+      "latitude": 19.8633366,
+      "longitude": 75.4332809
+    },
+    {
+      "external_id": "80",
+      "name": "CEAT CHOWK",
+      "latitude": 19.853056,
+      "longitude": 75.2062454
+    },
+    {
+      "external_id": "81",
+      "name": "CEAT CHOWK",
+      "latitude": 19.8534527,
+      "longitude": 75.2070084
+    },
+    {
+      "external_id": "82",
+      "name": "CENTRAL BUS STAND",
+      "latitude": 19.8809052,
+      "longitude": 75.3175659
+    },
+    {
+      "external_id": "83",
+      "name": "CENTRAL BUS STAND",
+      "latitude": 19.8809757,
+      "longitude": 75.3173676
+    },
+    {
+      "external_id": "84",
+      "name": "CENTRAL NAKA",
+      "latitude": 19.8838959,
+      "longitude": 75.3532486
+    },
+    {
+      "external_id": "85",
+      "name": "CENTRAL NAKA",
+      "latitude": 19.8837147,
+      "longitude": 75.3532867
+    },
+    {
+      "external_id": "86",
+      "name": "CHAITRA BAN LOAN/DISHA",
+      "latitude": 19.8057442,
+      "longitude": 75.2884216
+    },
+    {
+      "external_id": "87",
+      "name": "CHAITRA BAN LOAN/DISHA",
+      "latitude": 19.8058052,
+      "longitude": 75.2885742
+    },
+    {
+      "external_id": "88",
+      "name": "CHAMAN",
+      "latitude": 19.8885288,
+      "longitude": 75.3379822
+    },
+    {
+      "external_id": "89",
+      "name": "CHAMPA CHOWK",
+      "latitude": 19.8881149,
+      "longitude": 75.3415375
+    },
+    {
+      "external_id": "90",
+      "name": "CHAMPA CHOWK",
+      "latitude": 19.8880024,
+      "longitude": 75.3415375
+    },
+    {
+      "external_id": "91",
+      "name": "CHANAKYA PURI",
+      "latitude": 19.8585796,
+      "longitude": 75.3396912
+    },
+    {
+      "external_id": "92",
+      "name": "CHANAKYA PURI/PODAR SCHOOL",
+      "latitude": 19.8586655,
+      "longitude": 75.3394089
+    },
+    {
+      "external_id": "93",
+      "name": "CHATE CLASSES / JYOTI NAGAR",
+      "latitude": 19.8611584,
+      "longitude": 75.3353271
+    },
+    {
+      "external_id": "94",
+      "name": "CHATE DOWN",
+      "latitude": 19.8616657,
+      "longitude": 75.3356247
+    },
+    {
+      "external_id": "95",
+      "name": "CHELIPURA",
+      "latitude": 19.8892097,
+      "longitude": 75.3366547
+    },
+    {
+      "external_id": "96",
+      "name": "CHIKALTHANA",
+      "latitude": 19.8675365,
+      "longitude": 75.4064789
+    },
+    {
+      "external_id": "97",
+      "name": "CHIKALTHANA",
+      "latitude": 19.8679237,
+      "longitude": 75.4053192
+    },
+    {
+      "external_id": "98",
+      "name": "CHIKHALTHANA POLICE STATION",
+      "latitude": 19.8670807,
+      "longitude": 75.4103012
+    },
+    {
+      "external_id": "99",
+      "name": "CHISTIYA CHOWK",
+      "latitude": 19.8799629,
+      "longitude": 75.3607101
+    },
+    {
+      "external_id": "100",
+      "name": "CHISTIYA CHOWK",
+      "latitude": 19.8798485,
+      "longitude": 75.3601379
+    },
+    {
+      "external_id": "101",
+      "name": "CHITEGAON",
+      "latitude": 19.7589874,
+      "longitude": 75.2891388
+    },
+    {
+      "external_id": "102",
+      "name": "CHITEGAON",
+      "latitude": 19.7588234,
+      "longitude": 75.289299
+    },
+    {
+      "external_id": "103",
+      "name": "CHOKA",
+      "latitude": 20.0184879,
+      "longitude": 75.3939133
+    },
+    {
+      "external_id": "104",
+      "name": "CHOKA",
+      "latitude": 20.0182571,
+      "longitude": 75.3951263
+    },
+    {
+      "external_id": "105",
+      "name": "CIDCO BUS STAND",
+      "latitude": 19.875721,
+      "longitude": 75.3671417
+    },
+    {
+      "external_id": "106",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8738804,
+      "longitude": 75.3659744
+    },
+    {
+      "external_id": "107",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8742294,
+      "longitude": 75.3662643
+    },
+    {
+      "external_id": "108",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8740292,
+      "longitude": 75.3673325
+    },
+    {
+      "external_id": "109",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8739128,
+      "longitude": 75.3672333
+    },
+    {
+      "external_id": "110",
+      "name": "CIDCO MAHANAGAR 1",
+      "latitude": 19.8431988,
+      "longitude": 75.2601624
+    },
+    {
+      "external_id": "111",
+      "name": "CIDCO MAHANAGAR 1",
+      "latitude": 19.8433247,
+      "longitude": 75.2600098
+    },
+    {
+      "external_id": "112",
+      "name": "CIDCO MAHANAGAR 1 OFFICE",
+      "latitude": 19.8453236,
+      "longitude": 75.2556229
+    },
+    {
+      "external_id": "113",
+      "name": "CIDCO MAHANAGAR 1 OFFICE",
+      "latitude": 19.8453064,
+      "longitude": 75.2555313
+    },
+    {
+      "external_id": "114",
+      "name": "CIDCO MAHANAGAR 2",
+      "latitude": 19.8495712,
+      "longitude": 75.2698517
+    },
+    {
+      "external_id": "115",
+      "name": "CIDCO MAHANAGAR 2",
+      "latitude": 19.8500442,
+      "longitude": 75.2701492
+    },
+    {
+      "external_id": "116",
+      "name": "CIDCO MAHANAGAR 2",
+      "latitude": 19.8436108,
+      "longitude": 75.2596588
+    },
+    {
+      "external_id": "117",
+      "name": "CIDCO MAHANAGAR BUS STAND",
+      "latitude": 19.8483753,
+      "longitude": 75.2555237
+    },
+    {
+      "external_id": "118",
+      "name": "CIDCO OFFICE WALUJ MAHANAGAR",
+      "latitude": 19.8453102,
+      "longitude": 75.2555389
+    },
+    {
+      "external_id": "119",
+      "name": "CIDCO OFFICE WALUJ MAHANAGAR",
+      "latitude": 19.8453293,
+      "longitude": 75.255661
+    },
+    {
+      "external_id": "120",
+      "name": "CIIGMA",
+      "latitude": 19.8594189,
+      "longitude": 75.3349533
+    },
+    {
+      "external_id": "121",
+      "name": "CIIGMA",
+      "latitude": 19.8598804,
+      "longitude": 75.3350067
+    },
+    {
+      "external_id": "122",
+      "name": "SONERI MAHAL",
+      "latitude": 19.9004402,
+      "longitude": 75.3115997
+    },
+    {
+      "external_id": "123",
+      "name": "CHIKHALTHANA POLICE STATION",
+      "latitude": 19.86693,
+      "longitude": 75.4101868
+    },
+    {
+      "external_id": "124",
+      "name": "CITY CHOWK",
+      "latitude": 19.8883095,
+      "longitude": 75.3299637
+    },
+    {
+      "external_id": "125",
+      "name": "SATHE CHOWK",
+      "latitude": 19.8940411,
+      "longitude": 75.3363724
+    },
+    {
+      "external_id": "126",
+      "name": "COLLECTOR OFFICE",
+      "latitude": 19.8934841,
+      "longitude": 75.3387451
+    },
+    {
+      "external_id": "127",
+      "name": "COSMO",
+      "latitude": 19.8404484,
+      "longitude": 75.2321472
+    },
+    {
+      "external_id": "128",
+      "name": "COSMO",
+      "latitude": 19.8403645,
+      "longitude": 75.2327347
+    },
+    {
+      "external_id": "129",
+      "name": "DARGA",
+      "latitude": 20.0516758,
+      "longitude": 75.4018784
+    },
+    {
+      "external_id": "130",
+      "name": "DARGA",
+      "latitude": 20.0516605,
+      "longitude": 75.4020081
+    },
+    {
+      "external_id": "131",
+      "name": "DARGA",
+      "latitude": 19.8583088,
+      "longitude": 75.3345947
+    },
+    {
+      "external_id": "132",
+      "name": "DARGA",
+      "latitude": 19.8587151,
+      "longitude": 75.3346481
+    },
+    {
+      "external_id": "133",
+      "name": "DATTA MANDIR NAGAR",
+      "latitude": 19.8505382,
+      "longitude": 75.3552551
+    },
+    {
+      "external_id": "134",
+      "name": "DATTA MANDIR NAGAR",
+      "latitude": 19.8503246,
+      "longitude": 75.355011
+    },
+    {
+      "external_id": "135",
+      "name": "DAULATABAD",
+      "latitude": 19.9403229,
+      "longitude": 75.2202683
+    },
+    {
+      "external_id": "136",
+      "name": "DAULATABAD",
+      "latitude": 19.9434738,
+      "longitude": 75.2212448
+    },
+    {
+      "external_id": "137",
+      "name": "DAULATABAD",
+      "latitude": 19.9435749,
+      "longitude": 75.2211151
+    },
+    {
+      "external_id": "138",
+      "name": "DAULATABAD",
+      "latitude": 19.9399757,
+      "longitude": 75.2201309
+    },
+    {
+      "external_id": "139",
+      "name": "DELHI GATE",
+      "latitude": 19.8975296,
+      "longitude": 75.3374786
+    },
+    {
+      "external_id": "140",
+      "name": "DELHI GATE",
+      "latitude": 19.8970165,
+      "longitude": 75.3378982
+    },
+    {
+      "external_id": "141",
+      "name": "DEOGIRI COLLEGE",
+      "latitude": 19.8629112,
+      "longitude": 75.319809
+    },
+    {
+      "external_id": "142",
+      "name": "DEOGIRI COLLEGE",
+      "latitude": 19.862854,
+      "longitude": 75.3194275
+    },
+    {
+      "external_id": "143",
+      "name": "DEOLAI",
+      "latitude": 19.832777,
+      "longitude": 75.3616257
+    },
+    {
+      "external_id": "144",
+      "name": "DEOLAI CHOWK",
+      "latitude": 19.8497334,
+      "longitude": 75.3523788
+    },
+    {
+      "external_id": "145",
+      "name": "DEOLAI CHOWK",
+      "latitude": 19.8502655,
+      "longitude": 75.3513107
+    },
+    {
+      "external_id": "146",
+      "name": "DEOLAI CHOWK",
+      "latitude": 19.8499699,
+      "longitude": 75.3516922
+    },
+    {
+      "external_id": "147",
+      "name": "DEOLAI CHOWK",
+      "latitude": 19.8503704,
+      "longitude": 75.3525619
+    },
+    {
+      "external_id": "148",
+      "name": "DHOOT CAMP/ BHARAT PETROL PUMP",
+      "latitude": 19.7383232,
+      "longitude": 75.2945404
+    },
+    {
+      "external_id": "149",
+      "name": "DHOOT COMP/ BHARAT PETROL PUMP",
+      "latitude": 19.7386322,
+      "longitude": 75.2942886
+    },
+    {
+      "external_id": "150",
+      "name": "DHOOT HOSPITAL",
+      "latitude": 19.8715916,
+      "longitude": 75.3873291
+    },
+    {
+      "external_id": "151",
+      "name": "DHOOT HOSPITAL",
+      "latitude": 19.8714542,
+      "longitude": 75.3872452
+    },
+    {
+      "external_id": "152",
+      "name": "DISTRICT COURT",
+      "latitude": 19.8727074,
+      "longitude": 75.3209
+    },
+    {
+      "external_id": "153",
+      "name": "DISTRICT COURT",
+      "latitude": 19.8724384,
+      "longitude": 75.3208237
+    },
+    {
+      "external_id": "154",
+      "name": "DISTRICT HOSPITAL CHIKHALTHANA",
+      "latitude": 19.8680954,
+      "longitude": 75.4045105
+    },
+    {
+      "external_id": "155",
+      "name": "DISTRICT HOSPITAL CHIKHALTHANA",
+      "latitude": 19.867878,
+      "longitude": 75.4043579
+    },
+    {
+      "external_id": "156",
+      "name": "DOODH DAIRY",
+      "latitude": 19.8753223,
+      "longitude": 75.3342667
+    },
+    {
+      "external_id": "157",
+      "name": "DOODH DAIRY",
+      "latitude": 19.8746986,
+      "longitude": 75.3333435
+    },
+    {
+      "external_id": "158",
+      "name": "UNIVERSITY GATE",
+      "latitude": 19.8924122,
+      "longitude": 75.3145294
+    },
+    {
+      "external_id": "159",
+      "name": "DURGA ENGLISH SCHOOL",
+      "latitude": 19.7168942,
+      "longitude": 75.2992401
+    },
+    {
+      "external_id": "160",
+      "name": "DURGA ENGLISH SCHOOL",
+      "latitude": 19.7168541,
+      "longitude": 75.2993851
+    },
+    {
+      "external_id": "161",
+      "name": "DURGA MATA MANDIR",
+      "latitude": 19.8730316,
+      "longitude": 75.3451462
+    },
+    {
+      "external_id": "162",
+      "name": "DURGA MATA MANDIR",
+      "latitude": 19.8731442,
+      "longitude": 75.3452911
+    },
+    {
+      "external_id": "163",
+      "name": "ECHS POLYCLINIC/ MILITARY HOSPITAL",
+      "latitude": 19.8771763,
+      "longitude": 75.3044815
+    },
+    {
+      "external_id": "164",
+      "name": "ECHS/ POLY CLINIC- MILITARY HOSPITAL",
+      "latitude": 19.8769913,
+      "longitude": 75.3046188
+    },
+    {
+      "external_id": "165",
+      "name": "ELLORA CAVES",
+      "latitude": 20.022789,
+      "longitude": 75.1762695
+    },
+    {
+      "external_id": "166",
+      "name": "ELLORA CAVES",
+      "latitude": 20.022768,
+      "longitude": 75.176384
+    },
+    {
+      "external_id": "167",
+      "name": "ELLORA GAON / T POINT / MALOJIRAJE CHOWK",
+      "latitude": 20.0243034,
+      "longitude": 75.1612244
+    },
+    {
+      "external_id": "168",
+      "name": "ELLORA SCHOOL",
+      "latitude": 19.8494644,
+      "longitude": 75.366539
+    },
+    {
+      "external_id": "169",
+      "name": "ELLORA SCHOOL",
+      "latitude": 19.8496246,
+      "longitude": 75.3665848
+    },
+    {
+      "external_id": "170",
+      "name": "F.D.C CHOWK(AMBEDKAR CHOWK)",
+      "latitude": 19.839777,
+      "longitude": 75.2365875
+    },
+    {
+      "external_id": "171",
+      "name": "F.D.C CHOWK(AMBEDKAR CHOWK)",
+      "latitude": 19.8398304,
+      "longitude": 75.2373199
+    },
+    {
+      "external_id": "172",
+      "name": "FARALA TANDA/ JAL SHUDDHIKARAN KENDRA",
+      "latitude": 19.7219696,
+      "longitude": 75.2981415
+    },
+    {
+      "external_id": "173",
+      "name": "FARALA TANDA/ JAL SHUDDHIKARAN KENDRA",
+      "latitude": 19.7218437,
+      "longitude": 75.298378
+    },
+    {
+      "external_id": "174",
+      "name": "FAROLA FATA",
+      "latitude": 19.7285957,
+      "longitude": 75.295433
+    },
+    {
+      "external_id": "175",
+      "name": "FAROLA FATA",
+      "latitude": 19.7286682,
+      "longitude": 75.2956619
+    },
+    {
+      "external_id": "176",
+      "name": "FAROLA GAON",
+      "latitude": 19.7315426,
+      "longitude": 75.2950821
+    },
+    {
+      "external_id": "177",
+      "name": "FAROLA GAON",
+      "latitude": 19.7316151,
+      "longitude": 75.2952042
+    },
+    {
+      "external_id": "178",
+      "name": "FAZALPURA",
+      "latitude": 19.8931713,
+      "longitude": 75.3370438
+    },
+    {
+      "external_id": "179",
+      "name": "GAJANAN MAHARAJ CHOWK",
+      "latitude": 19.8685341,
+      "longitude": 75.3509521
+    },
+    {
+      "external_id": "180",
+      "name": "GAJANAN MAHARAJ MANDIR",
+      "latitude": 19.8693104,
+      "longitude": 75.3506546
+    },
+    {
+      "external_id": "181",
+      "name": "GANDHI PUTALA",
+      "latitude": 19.8879471,
+      "longitude": 75.3345337
+    },
+    {
+      "external_id": "182",
+      "name": "GANDILI PHATA",
+      "latitude": 19.8435307,
+      "longitude": 75.403038
+    },
+    {
+      "external_id": "183",
+      "name": "GANDILI PHATA",
+      "latitude": 19.8436851,
+      "longitude": 75.4039383
+    },
+    {
+      "external_id": "184",
+      "name": "COLLECTOR OFFICE",
+      "latitude": 19.8933563,
+      "longitude": 75.3376541
+    },
+    {
+      "external_id": "185",
+      "name": "GANESH COLONY",
+      "latitude": 19.8945675,
+      "longitude": 75.3419266
+    },
+    {
+      "external_id": "186",
+      "name": "GANORI FATA",
+      "latitude": 20.0390987,
+      "longitude": 75.3974152
+    },
+    {
+      "external_id": "187",
+      "name": "GANORI FATA",
+      "latitude": 20.0391216,
+      "longitude": 75.3976135
+    },
+    {
+      "external_id": "188",
+      "name": "GARWARE",
+      "latitude": 19.8077164,
+      "longitude": 75.2334824
+    },
+    {
+      "external_id": "189",
+      "name": "GARWARE MIDC",
+      "latitude": 19.8932342,
+      "longitude": 75.3653259
+    },
+    {
+      "external_id": "190",
+      "name": "GARWARE POLYSTER",
+      "latitude": 19.8931694,
+      "longitude": 75.3654556
+    },
+    {
+      "external_id": "191",
+      "name": "GARWARE POLYSTER",
+      "latitude": 19.8071976,
+      "longitude": 75.2334366
+    },
+    {
+      "external_id": "192",
+      "name": "GARWARE POLYSTER GATE 1",
+      "latitude": 19.8059025,
+      "longitude": 75.2323532
+    },
+    {
+      "external_id": "193",
+      "name": "GEORAI GAON",
+      "latitude": 19.7864895,
+      "longitude": 75.2926941
+    },
+    {
+      "external_id": "194",
+      "name": "GEORAI GAON",
+      "latitude": 19.7865334,
+      "longitude": 75.2928238
+    },
+    {
+      "external_id": "195",
+      "name": "GEORAI TANDA",
+      "latitude": 19.7901535,
+      "longitude": 75.2911911
+    },
+    {
+      "external_id": "196",
+      "name": "GEORAI TANDA",
+      "latitude": 19.7901955,
+      "longitude": 75.2913437
+    },
+    {
+      "external_id": "197",
+      "name": "GODAVARI PATBANDHARE",
+      "latitude": 19.8759213,
+      "longitude": 75.3424454
+    },
+    {
+      "external_id": "198",
+      "name": "GODAVARI PATBANDHARE",
+      "latitude": 19.8763084,
+      "longitude": 75.3427658
+    },
+    {
+      "external_id": "199",
+      "name": "GOLWADI FATA",
+      "latitude": 19.8549442,
+      "longitude": 75.27491
+    },
+    {
+      "external_id": "200",
+      "name": "GOLWADI FATA",
+      "latitude": 19.855814,
+      "longitude": 75.2753982
+    },
+    {
+      "external_id": "201",
+      "name": "GOLWADI T POINT",
+      "latitude": 19.8328323,
+      "longitude": 75.2904282
+    },
+    {
+      "external_id": "202",
+      "name": "GOLWADI T POINT",
+      "latitude": 19.8327522,
+      "longitude": 75.2905273
+    },
+    {
+      "external_id": "203",
+      "name": "GOPAL TEA",
+      "latitude": 19.8702183,
+      "longitude": 75.3272781
+    },
+    {
+      "external_id": "204",
+      "name": "GOVERNMENT HOSPITAL",
+      "latitude": 20.0806103,
+      "longitude": 75.4145508
+    },
+    {
+      "external_id": "205",
+      "name": "GOVERNMENT HOSPITAL",
+      "latitude": 20.0804462,
+      "longitude": 75.4147263
+    },
+    {
+      "external_id": "206",
+      "name": "GOVT POLYTECHNIC COLLEGE",
+      "latitude": 19.8626423,
+      "longitude": 75.3231964
+    },
+    {
+      "external_id": "207",
+      "name": "GOVT POLYTECHNIC COLLEGE",
+      "latitude": 19.8623676,
+      "longitude": 75.3230743
+    },
+    {
+      "external_id": "208",
+      "name": "GRISHNESHWAR MANDIR",
+      "latitude": 20.0249977,
+      "longitude": 75.1677628
+    },
+    {
+      "external_id": "209",
+      "name": "GRISHNESHWAR MANDIR",
+      "latitude": 20.024271,
+      "longitude": 75.1685181
+    },
+    {
+      "external_id": "210",
+      "name": "HISHI BANGLOW",
+      "latitude": 19.8960495,
+      "longitude": 75.3112488
+    },
+    {
+      "external_id": "211",
+      "name": "GURUDAKSHINA COLONY",
+      "latitude": 19.8450069,
+      "longitude": 75.258606
+    },
+    {
+      "external_id": "212",
+      "name": "GURUDAKSHINA COLONY",
+      "latitude": 19.8448525,
+      "longitude": 75.2580414
+    },
+    {
+      "external_id": "213",
+      "name": "GURUMAULINAGAR",
+      "latitude": 19.8448658,
+      "longitude": 75.390625
+    },
+    {
+      "external_id": "214",
+      "name": "GURUMAULINAGAR",
+      "latitude": 19.8449497,
+      "longitude": 75.3910675
+    },
+    {
+      "external_id": "215",
+      "name": "GURUPRASAD NAGAR",
+      "latitude": 19.8479595,
+      "longitude": 75.3741302
+    },
+    {
+      "external_id": "216",
+      "name": "GURUPRASAD NAGAR",
+      "latitude": 19.8480473,
+      "longitude": 75.3743591
+    },
+    {
+      "external_id": "217",
+      "name": "HANUMAN MANDIR",
+      "latitude": 19.8432026,
+      "longitude": 75.2465134
+    },
+    {
+      "external_id": "218",
+      "name": "HANUMAN MANDIR",
+      "latitude": 19.8432789,
+      "longitude": 75.2467041
+    },
+    {
+      "external_id": "219",
+      "name": "HANUMAN MANDIR (WATER PARK)",
+      "latitude": 19.9540901,
+      "longitude": 75.2196579
+    },
+    {
+      "external_id": "220",
+      "name": "HANUMAN MANDIR (WATER PARK)",
+      "latitude": 19.9535751,
+      "longitude": 75.219368
+    },
+    {
+      "external_id": "221",
+      "name": "HANUMAN NAGAR",
+      "latitude": 19.8659401,
+      "longitude": 75.3613892
+    },
+    {
+      "external_id": "222",
+      "name": "HANUMAN NAGAR",
+      "latitude": 19.8658333,
+      "longitude": 75.3613968
+    },
+    {
+      "external_id": "223",
+      "name": "HARSUL GAON",
+      "latitude": 19.9205418,
+      "longitude": 75.3525391
+    },
+    {
+      "external_id": "224",
+      "name": "HARSUL GAON",
+      "latitude": 19.9205856,
+      "longitude": 75.3526535
+    },
+    {
+      "external_id": "225",
+      "name": "HARSUL POLICE STATION",
+      "latitude": 19.9316139,
+      "longitude": 75.3533096
+    },
+    {
+      "external_id": "226",
+      "name": "HARSUL POLICE STATION",
+      "latitude": 19.9316254,
+      "longitude": 75.3534546
+    },
+    {
+      "external_id": "227",
+      "name": "HARSUL SAVANGI",
+      "latitude": 19.9545288,
+      "longitude": 75.3609848
+    },
+    {
+      "external_id": "228",
+      "name": "HARSUL SAVANGI",
+      "latitude": 19.9543877,
+      "longitude": 75.3612061
+    },
+    {
+      "external_id": "229",
+      "name": "HARSUL T POINT/ JALGAON T POINT",
+      "latitude": 19.9149342,
+      "longitude": 75.3522568
+    },
+    {
+      "external_id": "230",
+      "name": "HARSUL T POINT/ JALGAON T POINT",
+      "latitude": 19.9144058,
+      "longitude": 75.352684
+    },
+    {
+      "external_id": "231",
+      "name": "HARSUL TOLL NAKA",
+      "latitude": 19.9348545,
+      "longitude": 75.3536453
+    },
+    {
+      "external_id": "232",
+      "name": "HARSUL TOLL NAKA",
+      "latitude": 19.9348526,
+      "longitude": 75.3538361
+    },
+    {
+      "external_id": "233",
+      "name": "HEAD POST OFFICE",
+      "latitude": 19.8885803,
+      "longitude": 75.3253403
+    },
+    {
+      "external_id": "234",
+      "name": "HIGH COURT",
+      "latitude": 19.87496,
+      "longitude": 75.3589325
+    },
+    {
+      "external_id": "235",
+      "name": "HIGH COURT",
+      "latitude": 19.8748417,
+      "longitude": 75.3594742
+    },
+    {
+      "external_id": "236",
+      "name": "HIGH COURT COLONY (SANGRAM NAGAR)",
+      "latitude": 19.8435478,
+      "longitude": 75.335083
+    },
+    {
+      "external_id": "237",
+      "name": "KHULTABAD T POINT 1",
+      "latitude": 19.997221,
+      "longitude": 75.1925812
+    },
+    {
+      "external_id": "238",
+      "name": "HIMAYAT BAG",
+      "latitude": 19.9024658,
+      "longitude": 75.3409576
+    },
+    {
+      "external_id": "239",
+      "name": "HINDUSTAN AWAS",
+      "latitude": 19.8201714,
+      "longitude": 75.2794571
+    },
+    {
+      "external_id": "240",
+      "name": "GUEST HOUSE",
+      "latitude": 19.899456,
+      "longitude": 75.3114014
+    },
+    {
+      "external_id": "241",
+      "name": "HISHI BANGLOW",
+      "latitude": 19.8961906,
+      "longitude": 75.3111801
+    },
+    {
+      "external_id": "242",
+      "name": "HIVRA PHATA",
+      "latitude": 19.8659534,
+      "longitude": 75.5251541
+    },
+    {
+      "external_id": "243",
+      "name": "HIVRA PHATA",
+      "latitude": 19.866148,
+      "longitude": 75.5255432
+    },
+    {
+      "external_id": "244",
+      "name": "HOLY CROSS ENGLISH SCHOOL",
+      "latitude": 19.8759575,
+      "longitude": 75.3070831
+    },
+    {
+      "external_id": "245",
+      "name": "HOLY CROSS ENGLISH SCHOOL",
+      "latitude": 19.8760872,
+      "longitude": 75.307518
+    },
+    {
+      "external_id": "246",
+      "name": "HOTEL PANCHAVATI",
+      "latitude": 19.8727608,
+      "longitude": 75.3138809
+    },
+    {
+      "external_id": "247",
+      "name": "HOTEL PANCHVATI",
+      "latitude": 19.8726425,
+      "longitude": 75.3148727
+    },
+    {
+      "external_id": "248",
+      "name": "HUDCO CORNER",
+      "latitude": 19.9096756,
+      "longitude": 75.3459091
+    },
+    {
+      "external_id": "249",
+      "name": "HUDCO CORNER",
+      "latitude": 19.9092732,
+      "longitude": 75.3460922
+    },
+    {
+      "external_id": "250",
+      "name": "IMPACT VALLEY",
+      "latitude": 19.9311905,
+      "longitude": 75.2295837
+    },
+    {
+      "external_id": "251",
+      "name": "IMPACT VALLEY",
+      "latitude": 19.9312668,
+      "longitude": 75.2297821
+    },
+    {
+      "external_id": "252",
+      "name": "INDRAPRASTH COLONY",
+      "latitude": 19.8417606,
+      "longitude": 75.2268753
+    },
+    {
+      "external_id": "253",
+      "name": "INDRAPRASTH COLONY",
+      "latitude": 19.8419151,
+      "longitude": 75.2270813
+    },
+    {
+      "external_id": "254",
+      "name": "ITKHEDA",
+      "latitude": 19.8420773,
+      "longitude": 75.2931747
+    },
+    {
+      "external_id": "255",
+      "name": "ITKHEDA",
+      "latitude": 19.8414478,
+      "longitude": 75.2928238
+    },
+    {
+      "external_id": "256",
+      "name": "JAI BHADRA CHOWK",
+      "latitude": 19.8467979,
+      "longitude": 75.2521133
+    },
+    {
+      "external_id": "257",
+      "name": "JAI BHADRA CHOWK",
+      "latitude": 19.8468914,
+      "longitude": 75.2523499
+    },
+    {
+      "external_id": "258",
+      "name": "JAI BHAVANI NAGAR",
+      "latitude": 19.8654804,
+      "longitude": 75.3668823
+    },
+    {
+      "external_id": "259",
+      "name": "JAI BHAVANI NAGAR",
+      "latitude": 19.8656406,
+      "longitude": 75.3668976
+    },
+    {
+      "external_id": "260",
+      "name": "JAI BHAWANI CHOWK",
+      "latitude": 19.842968,
+      "longitude": 75.2334366
+    },
+    {
+      "external_id": "261",
+      "name": "JAI BHAWANI CHOWK",
+      "latitude": 19.8429203,
+      "longitude": 75.2334671
+    },
+    {
+      "external_id": "262",
+      "name": "JAI MALHAR CHOWK",
+      "latitude": 19.8533611,
+      "longitude": 75.2442703
+    },
+    {
+      "external_id": "263",
+      "name": "JAI MALHAR CHOWK",
+      "latitude": 19.85285,
+      "longitude": 75.2441559
+    },
+    {
+      "external_id": "264",
+      "name": "JAISWAL HALL",
+      "latitude": 19.9046383,
+      "longitude": 75.3570175
+    },
+    {
+      "external_id": "265",
+      "name": "JAISWAL HALL",
+      "latitude": 19.9045677,
+      "longitude": 75.3575058
+    },
+    {
+      "external_id": "266",
+      "name": "JAKAT NAKA",
+      "latitude": 19.8428707,
+      "longitude": 75.4084015
+    },
+    {
+      "external_id": "267",
+      "name": "JAKAT NAKA",
+      "latitude": 19.8431053,
+      "longitude": 75.4095383
+    },
+    {
+      "external_id": "268",
+      "name": "JANAKI HOTEL",
+      "latitude": 19.8583851,
+      "longitude": 75.3496704
+    },
+    {
+      "external_id": "269",
+      "name": "JANAKI HOTEL",
+      "latitude": 19.8583584,
+      "longitude": 75.3499069
+    },
+    {
+      "external_id": "270",
+      "name": "JATWADA T POINT",
+      "latitude": 19.9126816,
+      "longitude": 75.3490601
+    },
+    {
+      "external_id": "271",
+      "name": "JAWAHAR NAGAR POLICE STATION",
+      "latitude": 19.8648548,
+      "longitude": 75.3487091
+    },
+    {
+      "external_id": "272",
+      "name": "JAWAHAR NAGAR POLICE STATION",
+      "latitude": 19.8648128,
+      "longitude": 75.3488236
+    },
+    {
+      "external_id": "273",
+      "name": "JAY BABAJI CHOWK",
+      "latitude": 19.8425102,
+      "longitude": 75.2369995
+    },
+    {
+      "external_id": "274",
+      "name": "JAY BABAJI CHOWK",
+      "latitude": 19.84268,
+      "longitude": 75.2370529
+    },
+    {
+      "external_id": "275",
+      "name": "JNEC",
+      "latitude": 19.8810768,
+      "longitude": 75.3574143
+    },
+    {
+      "external_id": "276",
+      "name": "JNEC",
+      "latitude": 19.8808441,
+      "longitude": 75.3574371
+    },
+    {
+      "external_id": "277",
+      "name": "JOGESHWARI GAON",
+      "latitude": 19.8266697,
+      "longitude": 75.2050781
+    },
+    {
+      "external_id": "278",
+      "name": "JOGESHWARI T POINT",
+      "latitude": 19.8310318,
+      "longitude": 75.2033157
+    },
+    {
+      "external_id": "279",
+      "name": "JOGESHWARI T POINT",
+      "latitude": 19.8311176,
+      "longitude": 75.203125
+    },
+    {
+      "external_id": "280",
+      "name": "JUBILEE PARK",
+      "latitude": 19.888279,
+      "longitude": 75.3209839
+    },
+    {
+      "external_id": "281",
+      "name": "JUBLEE PARK",
+      "latitude": 19.8880329,
+      "longitude": 75.3205948
+    },
+    {
+      "external_id": "282",
+      "name": "JYOTI NAGAR",
+      "latitude": 19.8600273,
+      "longitude": 75.3313217
+    },
+    {
+      "external_id": "283",
+      "name": "JYOTI NAGAR",
+      "latitude": 19.8599853,
+      "longitude": 75.3311691
+    },
+    {
+      "external_id": "284",
+      "name": "KADARI HOSPITAL",
+      "latitude": 19.8914146,
+      "longitude": 75.2782669
+    },
+    {
+      "external_id": "285",
+      "name": "KAGAJIPURA",
+      "latitude": 19.9740791,
+      "longitude": 75.2115173
+    },
+    {
+      "external_id": "286",
+      "name": "KAGAJIPURA",
+      "latitude": 19.974268,
+      "longitude": 75.2116394
+    },
+    {
+      "external_id": "287",
+      "name": "KALA GANPATI MANDIR",
+      "latitude": 19.8832951,
+      "longitude": 75.3650665
+    },
+    {
+      "external_id": "288",
+      "name": "KALA GANPATI MANDIR",
+      "latitude": 19.8832149,
+      "longitude": 75.3652496
+    },
+    {
+      "external_id": "289",
+      "name": "SRIRAM CHOWK",
+      "latitude": 19.8707237,
+      "longitude": 75.335907
+    },
+    {
+      "external_id": "290",
+      "name": "SRIRAM CHOWK",
+      "latitude": 19.8696384,
+      "longitude": 75.3364258
+    },
+    {
+      "external_id": "291",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.86973,
+      "longitude": 75.3669357
+    },
+    {
+      "external_id": "292",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.8282986,
+      "longitude": 75.2471085
+    },
+    {
+      "external_id": "293",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.8688221,
+      "longitude": 75.3670273
+    },
+    {
+      "external_id": "294",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.8273697,
+      "longitude": 75.2468262
+    },
+    {
+      "external_id": "295",
+      "name": "KAMLAPUR FATA",
+      "latitude": 19.8488903,
+      "longitude": 75.2172852
+    },
+    {
+      "external_id": "296",
+      "name": "KAMLAPUR FATA",
+      "latitude": 19.8489857,
+      "longitude": 75.2170563
+    },
+    {
+      "external_id": "297",
+      "name": "KANCHAN NAGAR",
+      "latitude": 19.8190155,
+      "longitude": 75.2889862
+    },
+    {
+      "external_id": "298",
+      "name": "KANCHAN NAGAR",
+      "latitude": 19.8193893,
+      "longitude": 75.2891769
+    },
+    {
+      "external_id": "299",
+      "name": "KANCHANWADI",
+      "latitude": 19.8299294,
+      "longitude": 75.2901077
+    },
+    {
+      "external_id": "300",
+      "name": "KANCHANWADI",
+      "latitude": 19.8298778,
+      "longitude": 75.2902222
+    },
+    {
+      "external_id": "301",
+      "name": "KARMAD GRAMIN HOSPITAL",
+      "latitude": 19.8680439,
+      "longitude": 75.5469894
+    },
+    {
+      "external_id": "302",
+      "name": "KARMAD GRAMIN HOSPITAL",
+      "latitude": 19.8683186,
+      "longitude": 75.5473862
+    },
+    {
+      "external_id": "303",
+      "name": "KARMAD POLICE STATION",
+      "latitude": 19.866745,
+      "longitude": 75.5386047
+    },
+    {
+      "external_id": "304",
+      "name": "KARMAD POLICE STATION",
+      "latitude": 19.8672066,
+      "longitude": 75.5387116
+    },
+    {
+      "external_id": "305",
+      "name": "KASLIWAL TARANGAN",
+      "latitude": 19.8936672,
+      "longitude": 75.2745743
+    },
+    {
+      "external_id": "306",
+      "name": "KASLIWAL TARANGAN",
+      "latitude": 19.8933792,
+      "longitude": 75.2748566
+    },
+    {
+      "external_id": "307",
+      "name": "KHANDOBA MANDIR",
+      "latitude": 19.8439999,
+      "longitude": 75.2373276
+    },
+    {
+      "external_id": "308",
+      "name": "KHANDOBA MANDIR",
+      "latitude": 19.84408,
+      "longitude": 75.2372284
+    },
+    {
+      "external_id": "309",
+      "name": "KHULTABAD BUS STAND 1",
+      "latitude": 20.0099773,
+      "longitude": 75.1885681
+    },
+    {
+      "external_id": "310",
+      "name": "KHULTABAD BUS STAND 2",
+      "latitude": 20.0098591,
+      "longitude": 75.1888123
+    },
+    {
+      "external_id": "311",
+      "name": "KHULTABAD COURT",
+      "latitude": 20.0213757,
+      "longitude": 75.1767654
+    },
+    {
+      "external_id": "312",
+      "name": "KHULTABAD COURT",
+      "latitude": 20.004755,
+      "longitude": 75.1862412
+    },
+    {
+      "external_id": "313",
+      "name": "KHULTABAD",
+      "latitude": 19.9989872,
+      "longitude": 75.1915665
+    },
+    {
+      "external_id": "314",
+      "name": "KHULTABAD FATA",
+      "latitude": 20.086195,
+      "longitude": 75.4181976
+    },
+    {
+      "external_id": "315",
+      "name": "KHULTABAD FATA",
+      "latitude": 20.0860615,
+      "longitude": 75.4182968
+    },
+    {
+      "external_id": "316",
+      "name": "KHULTABAD T POINT 1",
+      "latitude": 19.9971104,
+      "longitude": 75.1924515
+    },
+    {
+      "external_id": "317",
+      "name": "KHULTABAD",
+      "latitude": 19.9989052,
+      "longitude": 75.1915665
+    },
+    {
+      "external_id": "318",
+      "name": "KHUMBEPHAL",
+      "latitude": 19.866806,
+      "longitude": 75.4856567
+    },
+    {
+      "external_id": "319",
+      "name": "KHUMBEPHAL",
+      "latitude": 19.8669739,
+      "longitude": 75.4859619
+    },
+    {
+      "external_id": "320",
+      "name": "KILEARK",
+      "latitude": 19.8930855,
+      "longitude": 75.3303833
+    },
+    {
+      "external_id": "321",
+      "name": "KILEARK",
+      "latitude": 19.8933735,
+      "longitude": 75.3307877
+    },
+    {
+      "external_id": "322",
+      "name": "KOHINOOR COLLEGE",
+      "latitude": 19.9935379,
+      "longitude": 75.1944885
+    },
+    {
+      "external_id": "323",
+      "name": "KOHINOOR COLLEGE",
+      "latitude": 19.9934864,
+      "longitude": 75.1944046
+    },
+    {
+      "external_id": "324",
+      "name": "KOTLA COLONY",
+      "latitude": 19.8720093,
+      "longitude": 75.3229523
+    },
+    {
+      "external_id": "325",
+      "name": "KOTLA COLONY",
+      "latitude": 19.8722687,
+      "longitude": 75.3233108
+    },
+    {
+      "external_id": "326",
+      "name": "KRANTI CHOWK",
+      "latitude": 19.8729267,
+      "longitude": 75.3278656
+    },
+    {
+      "external_id": "327",
+      "name": "KRANTI CHOWK",
+      "latitude": 19.8736038,
+      "longitude": 75.3289337
+    },
+    {
+      "external_id": "328",
+      "name": "LADGAON",
+      "latitude": 19.8664207,
+      "longitude": 75.5117874
+    },
+    {
+      "external_id": "329",
+      "name": "LADGAON",
+      "latitude": 19.8667011,
+      "longitude": 75.5109787
+    },
+    {
+      "external_id": "330",
+      "name": "LIBHEER CHOWK",
+      "latitude": 19.8663292,
+      "longitude": 75.4813919
+    },
+    {
+      "external_id": "331",
+      "name": "LIBHEER CHOWK",
+      "latitude": 19.8667602,
+      "longitude": 75.48172
+    },
+    {
+      "external_id": "332",
+      "name": "LIC OFFICE",
+      "latitude": 19.8732986,
+      "longitude": 75.3174667
+    },
+    {
+      "external_id": "333",
+      "name": "LIC OFFICE",
+      "latitude": 19.8737297,
+      "longitude": 75.3167954
+    },
+    {
+      "external_id": "334",
+      "name": "LOKMAT",
+      "latitude": 19.874979,
+      "longitude": 75.3582306
+    },
+    {
+      "external_id": "335",
+      "name": "LOKMAT",
+      "latitude": 19.8747215,
+      "longitude": 75.3573608
+    },
+    {
+      "external_id": "336",
+      "name": "LOKMAT CBS-KARMAD",
+      "latitude": 19.867075,
+      "longitude": 75.4950027
+    },
+    {
+      "external_id": "337",
+      "name": "LOKMAT CBS-KARMAD",
+      "latitude": 19.8673611,
+      "longitude": 75.4949112
+    },
+    {
+      "external_id": "338",
+      "name": "LOKSEVA HOTEL/ HIRAPUR WADI",
+      "latitude": 19.8628826,
+      "longitude": 75.4470901
+    },
+    {
+      "external_id": "339",
+      "name": "LOKSEVA HOTEL/HIRAPUR WADI",
+      "latitude": 19.8630295,
+      "longitude": 75.4469223
+    },
+    {
+      "external_id": "340",
+      "name": "LOKUNARA MAHAVIHAR",
+      "latitude": 20.0038891,
+      "longitude": 75.3894501
+    },
+    {
+      "external_id": "341",
+      "name": "LOKUNARA MAHAVIHAR",
+      "latitude": 20.0038414,
+      "longitude": 75.3898239
+    },
+    {
+      "external_id": "342",
+      "name": "M-2",
+      "latitude": 19.9014702,
+      "longitude": 75.3557663
+    },
+    {
+      "external_id": "343",
+      "name": "M-2",
+      "latitude": 19.8992367,
+      "longitude": 75.356987
+    },
+    {
+      "external_id": "344",
+      "name": "MACHIDRANATH MANDIR",
+      "latitude": 19.897459,
+      "longitude": 75.2683258
+    },
+    {
+      "external_id": "345",
+      "name": "MACHIDRANATH MANDIR",
+      "latitude": 19.8973694,
+      "longitude": 75.2682495
+    },
+    {
+      "external_id": "346",
+      "name": "MADHUBAN HOTEL",
+      "latitude": 19.8501988,
+      "longitude": 75.362442
+    },
+    {
+      "external_id": "347",
+      "name": "MADHUBAN HOTEL",
+      "latitude": 19.8503971,
+      "longitude": 75.3625641
+    },
+    {
+      "external_id": "348",
+      "name": "MADNI CHOWK",
+      "latitude": 19.8856392,
+      "longitude": 75.3471832
+    },
+    {
+      "external_id": "349",
+      "name": "MADNI CHOWK",
+      "latitude": 19.8853626,
+      "longitude": 75.3473358
+    },
+    {
+      "external_id": "350",
+      "name": "MAHANUBHAV ASHRAM",
+      "latitude": 19.8539677,
+      "longitude": 75.3016739
+    },
+    {
+      "external_id": "351",
+      "name": "MAHANUBHAV ASHRAM",
+      "latitude": 19.8543529,
+      "longitude": 75.3016892
+    },
+    {
+      "external_id": "352",
+      "name": "MAHARANA PRATAP CHOWK",
+      "latitude": 19.8393745,
+      "longitude": 75.2410507
+    },
+    {
+      "external_id": "353",
+      "name": "MAHARANA PRATAP CHOWK",
+      "latitude": 19.8395309,
+      "longitude": 75.2418823
+    },
+    {
+      "external_id": "354",
+      "name": "MAHARASHTRA BANK",
+      "latitude": 19.8943977,
+      "longitude": 75.3124161
+    },
+    {
+      "external_id": "355",
+      "name": "MAHARASHTRA BANK",
+      "latitude": 19.8944893,
+      "longitude": 75.3125153
+    },
+    {
+      "external_id": "356",
+      "name": "MAHAVIR CHOWK",
+      "latitude": 19.838747,
+      "longitude": 75.2481308
+    },
+    {
+      "external_id": "357",
+      "name": "MAHAVIR CHOWK",
+      "latitude": 19.8388329,
+      "longitude": 75.2489929
+    },
+    {
+      "external_id": "358",
+      "name": "MAIN BUILDING",
+      "latitude": 19.9065952,
+      "longitude": 75.3130035
+    },
+    {
+      "external_id": "359",
+      "name": "GANESH COLONY",
+      "latitude": 19.8943729,
+      "longitude": 75.3417587
+    },
+    {
+      "external_id": "360",
+      "name": "MAJNU HILL",
+      "latitude": 19.8968239,
+      "longitude": 75.3434677
+    },
+    {
+      "external_id": "361",
+      "name": "MAKA MASJID",
+      "latitude": 19.8382797,
+      "longitude": 75.3564606
+    },
+    {
+      "external_id": "362",
+      "name": "MAKA MASJID",
+      "latitude": 19.8382511,
+      "longitude": 75.3565903
+    },
+    {
+      "external_id": "363",
+      "name": "MARATHWADA AUTO CLUSTER",
+      "latitude": 19.8446922,
+      "longitude": 75.2018585
+    },
+    {
+      "external_id": "364",
+      "name": "MARATHWADA AUTO CLUSTER",
+      "latitude": 19.8453064,
+      "longitude": 75.2016678
+    },
+    {
+      "external_id": "365",
+      "name": "MATPATI",
+      "latitude": 19.9749222,
+      "longitude": 75.3780365
+    },
+    {
+      "external_id": "366",
+      "name": "MATPATI",
+      "latitude": 19.9747925,
+      "longitude": 75.3781891
+    },
+    {
+      "external_id": "367",
+      "name": "MAULANA AZAD COLLEGE",
+      "latitude": 19.9075031,
+      "longitude": 75.3442154
+    },
+    {
+      "external_id": "368",
+      "name": "MAULANA AZAD COLLEGE",
+      "latitude": 19.9065399,
+      "longitude": 75.3437042
+    },
+    {
+      "external_id": "369",
+      "name": "MAULI NAGAR",
+      "latitude": 19.8505116,
+      "longitude": 75.3584747
+    },
+    {
+      "external_id": "370",
+      "name": "MAULI NAGAR",
+      "latitude": 19.8508129,
+      "longitude": 75.3587341
+    },
+    {
+      "external_id": "371",
+      "name": "MAUSALA BUDDHA VIHAR",
+      "latitude": 19.971262,
+      "longitude": 75.2175751
+    },
+    {
+      "external_id": "372",
+      "name": "MAUSALA BUDDHA VIHAR",
+      "latitude": 19.9713707,
+      "longitude": 75.2173691
+    },
+    {
+      "external_id": "373",
+      "name": "MC DONALD AIRPORT",
+      "latitude": 19.8698597,
+      "longitude": 75.3939896
+    },
+    {
+      "external_id": "374",
+      "name": "MC DONALD AIRPORT",
+      "latitude": 19.8701801,
+      "longitude": 75.3935242
+    },
+    {
+      "external_id": "375",
+      "name": "MHASOBA MANDIR",
+      "latitude": 19.9951801,
+      "longitude": 75.3870697
+    },
+    {
+      "external_id": "376",
+      "name": "MHASOBA MANDIR",
+      "latitude": 19.9952278,
+      "longitude": 75.3872528
+    },
+    {
+      "external_id": "377",
+      "name": "MILL CORNER",
+      "latitude": 19.8834419,
+      "longitude": 75.3171768
+    },
+    {
+      "external_id": "378",
+      "name": "MILL CORNER",
+      "latitude": 19.8835354,
+      "longitude": 75.3169784
+    },
+    {
+      "external_id": "379",
+      "name": "MIT COLLEGE",
+      "latitude": 19.8516884,
+      "longitude": 75.3225937
+    },
+    {
+      "external_id": "380",
+      "name": "MIT COLLEGE",
+      "latitude": 19.8516903,
+      "longitude": 75.3216476
+    },
+    {
+      "external_id": "381",
+      "name": "MITMITA",
+      "latitude": 19.9006043,
+      "longitude": 75.2627487
+    },
+    {
+      "external_id": "382",
+      "name": "MITMITA",
+      "latitude": 19.9008827,
+      "longitude": 75.2626114
+    },
+    {
+      "external_id": "383",
+      "name": "MOHATADEVI MANDIR",
+      "latitude": 19.845356,
+      "longitude": 75.2446823
+    },
+    {
+      "external_id": "384",
+      "name": "MOHATADEVI MANDIR",
+      "latitude": 19.8454628,
+      "longitude": 75.2443161
+    },
+    {
+      "external_id": "385",
+      "name": "MONDHA NAKA",
+      "latitude": 19.8755207,
+      "longitude": 75.3388672
+    },
+    {
+      "external_id": "386",
+      "name": "MONDHA NAKA",
+      "latitude": 19.8757286,
+      "longitude": 75.339798
+    },
+    {
+      "external_id": "387",
+      "name": "MONIKA HOTEL/ADITI GARDEN",
+      "latitude": 19.8666782,
+      "longitude": 75.5207214
+    },
+    {
+      "external_id": "388",
+      "name": "MONIKA HOTEL/ADITI GARDEN",
+      "latitude": 19.8664246,
+      "longitude": 75.5211029
+    },
+    {
+      "external_id": "389",
+      "name": "MORE CHOWK",
+      "latitude": 19.839014,
+      "longitude": 75.2458801
+    },
+    {
+      "external_id": "390",
+      "name": "MORE CHOWK",
+      "latitude": 19.8391895,
+      "longitude": 75.2469101
+    },
+    {
+      "external_id": "391",
+      "name": "MORE CHOWK",
+      "latitude": 19.8394756,
+      "longitude": 75.2466965
+    },
+    {
+      "external_id": "392",
+      "name": "MSEB SHIKSHAK COLONEY",
+      "latitude": 19.7133236,
+      "longitude": 75.3000717
+    },
+    {
+      "external_id": "393",
+      "name": "MSEB SHIKSHAK COLONY",
+      "latitude": 19.7132626,
+      "longitude": 75.2999191
+    },
+    {
+      "external_id": "394",
+      "name": "MTDC",
+      "latitude": 19.8619595,
+      "longitude": 75.3133316
+    },
+    {
+      "external_id": "395",
+      "name": "MTDC",
+      "latitude": 19.8617592,
+      "longitude": 75.3134766
+    },
+    {
+      "external_id": "396",
+      "name": "MUKUNDWADI POLICE STATION",
+      "latitude": 19.8723812,
+      "longitude": 75.3761291
+    },
+    {
+      "external_id": "397",
+      "name": "MUKUNDWADI PVR",
+      "latitude": 19.8722115,
+      "longitude": 75.3776855
+    },
+    {
+      "external_id": "398",
+      "name": "MUKUNDWADI PVR",
+      "latitude": 19.8723316,
+      "longitude": 75.3772659
+    },
+    {
+      "external_id": "399",
+      "name": "NAGAR NAKA",
+      "latitude": 19.8768807,
+      "longitude": 75.299675
+    },
+    {
+      "external_id": "400",
+      "name": "NAGAR NAKA/ KENDRIYA VIDYALAY",
+      "latitude": 19.8762703,
+      "longitude": 75.3015137
+    },
+    {
+      "external_id": "401",
+      "name": "NAGAR NAKA/ KENDRIYA VIDYALAY",
+      "latitude": 19.875433,
+      "longitude": 75.3000488
+    },
+    {
+      "external_id": "402",
+      "name": "NAIK NAGAR",
+      "latitude": 19.8505077,
+      "longitude": 75.3603592
+    },
+    {
+      "external_id": "403",
+      "name": "NAIK NAGAR",
+      "latitude": 19.8505917,
+      "longitude": 75.3613205
+    },
+    {
+      "external_id": "404",
+      "name": "NAKA MAJID",
+      "latitude": 19.8382397,
+      "longitude": 75.3564987
+    },
+    {
+      "external_id": "405",
+      "name": "NAKSHATRAWADI",
+      "latitude": 19.8133087,
+      "longitude": 75.2878418
+    },
+    {
+      "external_id": "406",
+      "name": "NAKSHATRAWADI",
+      "latitude": 19.8132439,
+      "longitude": 75.2879105
+    },
+    {
+      "external_id": "407",
+      "name": "NANDRABAD DED COLLEGE",
+      "latitude": 19.9881973,
+      "longitude": 75.2000961
+    },
+    {
+      "external_id": "408",
+      "name": "NANDRABAD DED COLLEGE",
+      "latitude": 19.9883118,
+      "longitude": 75.2001419
+    },
+    {
+      "external_id": "409",
+      "name": "NAYGAON FATA",
+      "latitude": 19.9519138,
+      "longitude": 75.3573914
+    },
+    {
+      "external_id": "410",
+      "name": "NAYGAON FATA",
+      "latitude": 19.9519062,
+      "longitude": 75.3576126
+    },
+    {
+      "external_id": "411",
+      "name": "NILAJGAON FATA",
+      "latitude": 19.708849,
+      "longitude": 75.3004913
+    },
+    {
+      "external_id": "412",
+      "name": "NILAJGAON FATA",
+      "latitude": 19.7086792,
+      "longitude": 75.300621
+    },
+    {
+      "external_id": "413",
+      "name": "NISHANT PARK",
+      "latitude": 19.8511906,
+      "longitude": 75.3274612
+    },
+    {
+      "external_id": "414",
+      "name": "NISHANT PARK",
+      "latitude": 19.8510818,
+      "longitude": 75.3264694
+    },
+    {
+      "external_id": "415",
+      "name": "NUTAN COLONY",
+      "latitude": 19.8766632,
+      "longitude": 75.3286133
+    },
+    {
+      "external_id": "416",
+      "name": "NUTAN COLONY",
+      "latitude": 19.8768005,
+      "longitude": 75.3284454
+    },
+    {
+      "external_id": "417",
+      "name": "OASIS CHOWK",
+      "latitude": 19.8375301,
+      "longitude": 75.252861
+    },
+    {
+      "external_id": "418",
+      "name": "OASIS CHOWK",
+      "latitude": 19.8375702,
+      "longitude": 75.2535934
+    },
+    {
+      "external_id": "419",
+      "name": "OASIS/PANDHARPUR CHOWK",
+      "latitude": 19.83675,
+      "longitude": 75.2532272
+    },
+    {
+      "external_id": "420",
+      "name": "OYSTER SCHOOL",
+      "latitude": 19.8638897,
+      "longitude": 75.4533234
+    },
+    {
+      "external_id": "421",
+      "name": "OYSTER SCHOOL",
+      "latitude": 19.8641872,
+      "longitude": 75.4532471
+    },
+    {
+      "external_id": "422",
+      "name": "PADAMPURA/ AYHODHYA NAGARI",
+      "latitude": 19.8679428,
+      "longitude": 75.3117905
+    },
+    {
+      "external_id": "423",
+      "name": "PADAMPURA/ AYHODHYA NAGARI",
+      "latitude": 19.867815,
+      "longitude": 75.3115845
+    },
+    {
+      "external_id": "424",
+      "name": "PADEGAON",
+      "latitude": 19.8829632,
+      "longitude": 75.2919083
+    },
+    {
+      "external_id": "425",
+      "name": "PADEGAON",
+      "latitude": 19.8824615,
+      "longitude": 75.2927551
+    },
+    {
+      "external_id": "426",
+      "name": "PAITHAN PHATA",
+      "latitude": 19.8202839,
+      "longitude": 75.2419052
+    },
+    {
+      "external_id": "427",
+      "name": "PAITHAN PHATA",
+      "latitude": 19.8199768,
+      "longitude": 75.2421494
+    },
+    {
+      "external_id": "428",
+      "name": "PAITHANI SAREES (ABAD COTTAGE INDUSTRIES)",
+      "latitude": 19.9830341,
+      "longitude": 75.2032852
+    },
+    {
+      "external_id": "429",
+      "name": "PAITHANI SAREES (ABAD COTTAGE INDUSTRIES)",
+      "latitude": 19.9828834,
+      "longitude": 75.2034912
+    },
+    {
+      "external_id": "430",
+      "name": "PANALAL NAGAR",
+      "latitude": 19.9444122,
+      "longitude": 75.3536453
+    },
+    {
+      "external_id": "431",
+      "name": "PANALAL NAGAR",
+      "latitude": 19.9445572,
+      "longitude": 75.3541336
+    },
+    {
+      "external_id": "432",
+      "name": "DR.AMBEDKAR LAW COLLEGE",
+      "latitude": 19.8899441,
+      "longitude": 75.3121109
+    },
+    {
+      "external_id": "433",
+      "name": "PANDHARPUR GAON",
+      "latitude": 19.8344708,
+      "longitude": 75.2512054
+    },
+    {
+      "external_id": "434",
+      "name": "PANDHARPUR GAON",
+      "latitude": 19.8335838,
+      "longitude": 75.2507477
+    },
+    {
+      "external_id": "435",
+      "name": "PARSHAVANATH CHOWK",
+      "latitude": 19.8969593,
+      "longitude": 75.3603668
+    },
+    {
+      "external_id": "436",
+      "name": "PARSHAVANATH CHOWK",
+      "latitude": 19.8971157,
+      "longitude": 75.3602753
+    },
+    {
+      "external_id": "437",
+      "name": "PATEL LAWNS",
+      "latitude": 19.8536053,
+      "longitude": 75.3102799
+    },
+    {
+      "external_id": "438",
+      "name": "PATEL LAWNS",
+      "latitude": 19.8534088,
+      "longitude": 75.3100815
+    },
+    {
+      "external_id": "439",
+      "name": "PHULAMBARI X 1",
+      "latitude": 20.0120201,
+      "longitude": 75.1954269
+    },
+    {
+      "external_id": "440",
+      "name": "PHULAMBARI X 2",
+      "latitude": 20.0120029,
+      "longitude": 75.1952744
+    },
+    {
+      "external_id": "441",
+      "name": "PHULAMBRI",
+      "latitude": 20.0881939,
+      "longitude": 75.420929
+    },
+    {
+      "external_id": "442",
+      "name": "PHULE NAGAR",
+      "latitude": 19.927597,
+      "longitude": 75.3527603
+    },
+    {
+      "external_id": "443",
+      "name": "PHULE NAGAR",
+      "latitude": 19.9276028,
+      "longitude": 75.3528213
+    },
+    {
+      "external_id": "444",
+      "name": "PIARLESS ACADEMY",
+      "latitude": 19.9817333,
+      "longitude": 75.3822708
+    },
+    {
+      "external_id": "445",
+      "name": "PIARLESS ACADEMY",
+      "latitude": 19.9749718,
+      "longitude": 75.3780365
+    },
+    {
+      "external_id": "446",
+      "name": "PICNIC POINT",
+      "latitude": 19.9242401,
+      "longitude": 75.2317123
+    },
+    {
+      "external_id": "447",
+      "name": "PICNIC POINT",
+      "latitude": 19.9242706,
+      "longitude": 75.231781
+    },
+    {
+      "external_id": "448",
+      "name": "POLICE COMMISSIONER OFFICE",
+      "latitude": 19.8855553,
+      "longitude": 75.3185501
+    },
+    {
+      "external_id": "449",
+      "name": "PRATAPNAGAR / BHAJIWALI BAI PUTLA/PEER BAZAAR",
+      "latitude": 19.8620644,
+      "longitude": 75.3279953
+    },
+    {
+      "external_id": "450",
+      "name": "PRATAPNAGAR / BHAJIWALI BAI PUTLA/PEER BAZAAR",
+      "latitude": 19.8623695,
+      "longitude": 75.3267136
+    },
+    {
+      "external_id": "451",
+      "name": "PRATHAMESH NAGARI",
+      "latitude": 19.8473015,
+      "longitude": 75.353035
+    },
+    {
+      "external_id": "452",
+      "name": "PRATHAMESH NAGARI",
+      "latitude": 19.84758,
+      "longitude": 75.3530731
+    },
+    {
+      "external_id": "453",
+      "name": "PUNDLIK NAGAR",
+      "latitude": 19.8659954,
+      "longitude": 75.3596878
+    },
+    {
+      "external_id": "454",
+      "name": "PUNDLIK NAGAR",
+      "latitude": 19.8657703,
+      "longitude": 75.3590927
+    },
+    {
+      "external_id": "455",
+      "name": "QUADRI HOSPITAL",
+      "latitude": 19.8891926,
+      "longitude": 75.2811203
+    },
+    {
+      "external_id": "456",
+      "name": "QUADRI HOSPITAL",
+      "latitude": 19.8895378,
+      "longitude": 75.2812347
+    },
+    {
+      "external_id": "457",
+      "name": "QUAZIWADA",
+      "latitude": 19.8908138,
+      "longitude": 75.3216095
+    },
+    {
+      "external_id": "458",
+      "name": "R. L . STEEL",
+      "latitude": 19.7428837,
+      "longitude": 75.293129
+    },
+    {
+      "external_id": "459",
+      "name": "R. L . STEEL",
+      "latitude": 19.7429123,
+      "longitude": 75.2933502
+    },
+    {
+      "external_id": "460",
+      "name": "RAILWAY STATION",
+      "latitude": 19.860611,
+      "longitude": 75.3105621
+    },
+    {
+      "external_id": "461",
+      "name": "RAM GOPAL NAGAR",
+      "latitude": 19.8915424,
+      "longitude": 75.2774506
+    },
+    {
+      "external_id": "462",
+      "name": "RAM GOPAL NAGAR",
+      "latitude": 19.8913326,
+      "longitude": 75.278244
+    },
+    {
+      "external_id": "463",
+      "name": "RAM NAGAR",
+      "latitude": 19.872036,
+      "longitude": 75.3846741
+    },
+    {
+      "external_id": "464",
+      "name": "RAM NAGAR",
+      "latitude": 19.8718948,
+      "longitude": 75.3840637
+    },
+    {
+      "external_id": "465",
+      "name": "RAMA NAGAR",
+      "latitude": 19.8743057,
+      "longitude": 75.3312988
+    },
+    {
+      "external_id": "466",
+      "name": "RAMA NAGAR",
+      "latitude": 19.8743134,
+      "longitude": 75.3319321
+    },
+    {
+      "external_id": "467",
+      "name": "RAMABAI NAGAR",
+      "latitude": 19.7460671,
+      "longitude": 75.2920456
+    },
+    {
+      "external_id": "468",
+      "name": "RAMABAI NAGAR",
+      "latitude": 19.7461739,
+      "longitude": 75.2922134
+    },
+    {
+      "external_id": "469",
+      "name": "RAMAI CHOWK",
+      "latitude": 19.8317604,
+      "longitude": 75.1996536
+    },
+    {
+      "external_id": "470",
+      "name": "RAMAI CHOWK",
+      "latitude": 19.8319664,
+      "longitude": 75.1994858
+    },
+    {
+      "external_id": "471",
+      "name": "RAMDAS TOWER",
+      "latitude": 19.8662071,
+      "longitude": 75.3555985
+    },
+    {
+      "external_id": "472",
+      "name": "RAMDAS TOWER",
+      "latitude": 19.8662205,
+      "longitude": 75.3552093
+    },
+    {
+      "external_id": "473",
+      "name": "RANJANGAON",
+      "latitude": 19.8429165,
+      "longitude": 75.2222748
+    },
+    {
+      "external_id": "474",
+      "name": "RANJANGAON",
+      "latitude": 19.8430901,
+      "longitude": 75.2221909
+    },
+    {
+      "external_id": "475",
+      "name": "RANJANVAN SOCIETY",
+      "latitude": 19.9029236,
+      "longitude": 75.3542252
+    },
+    {
+      "external_id": "476",
+      "name": "RANJANVAN SOCIETY",
+      "latitude": 19.9027844,
+      "longitude": 75.3552246
+    },
+    {
+      "external_id": "477",
+      "name": "RASHTRAWADI BHAVAN/ POWER HOUSE",
+      "latitude": 19.9131412,
+      "longitude": 75.3493729
+    },
+    {
+      "external_id": "478",
+      "name": "RASHTRAWADI BHAVAN/ POWER HOUSE",
+      "latitude": 19.9127045,
+      "longitude": 75.3490677
+    },
+    {
+      "external_id": "479",
+      "name": "RAVIDAS CHOWK",
+      "latitude": 19.8657131,
+      "longitude": 75.3643951
+    },
+    {
+      "external_id": "480",
+      "name": "RELIANCE MALL",
+      "latitude": 19.8662491,
+      "longitude": 75.3494492
+    },
+    {
+      "external_id": "481",
+      "name": "RELIANCE MALL",
+      "latitude": 19.8662338,
+      "longitude": 75.3495865
+    },
+    {
+      "external_id": "482",
+      "name": "RENUKA MATA MANDIR",
+      "latitude": 19.8499508,
+      "longitude": 75.3392029
+    },
+    {
+      "external_id": "483",
+      "name": "RENUKA MATA MANDIR",
+      "latitude": 19.849863,
+      "longitude": 75.3386078
+    },
+    {
+      "external_id": "484",
+      "name": "N9 RENUKA MATA MANDIR",
+      "latitude": 19.8995247,
+      "longitude": 75.3611679
+    },
+    {
+      "external_id": "485",
+      "name": "N9 RENUKA MATA MANDIR",
+      "latitude": 19.8996849,
+      "longitude": 75.3613663
+    },
+    {
+      "external_id": "486",
+      "name": "ROKDIYA HANUMAN COLONY",
+      "latitude": 19.8752651,
+      "longitude": 75.3365097
+    },
+    {
+      "external_id": "487",
+      "name": "ROKDIYA HANUMAN COLONY",
+      "latitude": 19.8755188,
+      "longitude": 75.3365707
+    },
+    {
+      "external_id": "488",
+      "name": "ROPLEKAR HOSPITAL",
+      "latitude": 19.8661766,
+      "longitude": 75.3365326
+    },
+    {
+      "external_id": "489",
+      "name": "ROPLEKAR HOSPITAL",
+      "latitude": 19.8673344,
+      "longitude": 75.3365631
+    },
+    {
+      "external_id": "490",
+      "name": "SALIM ALI LAKE",
+      "latitude": 19.8990326,
+      "longitude": 75.3452377
+    },
+    {
+      "external_id": "491",
+      "name": "ROSE GARDEN N-12",
+      "latitude": 19.9006634,
+      "longitude": 75.3486099
+    },
+    {
+      "external_id": "492",
+      "name": "ROSEBUD SCHOOL",
+      "latitude": 19.8525066,
+      "longitude": 75.2491837
+    },
+    {
+      "external_id": "493",
+      "name": "ROSEBUD SCHOOL",
+      "latitude": 19.8526287,
+      "longitude": 75.2492065
+    },
+    {
+      "external_id": "494",
+      "name": "ROSHAN GATE",
+      "latitude": 19.8875427,
+      "longitude": 75.3455124
+    },
+    {
+      "external_id": "495",
+      "name": "ROSHAN GATE",
+      "latitude": 19.887476,
+      "longitude": 75.345459
+    },
+    {
+      "external_id": "496",
+      "name": "RTO OFFICE",
+      "latitude": 19.8631267,
+      "longitude": 75.3108063
+    },
+    {
+      "external_id": "497",
+      "name": "RTO OFFICE",
+      "latitude": 19.8629589,
+      "longitude": 75.3105774
+    },
+    {
+      "external_id": "498",
+      "name": "RUCHA INDUSTRIES",
+      "latitude": 19.8503151,
+      "longitude": 75.2112503
+    },
+    {
+      "external_id": "499",
+      "name": "RUCHA INDUSTRIES",
+      "latitude": 19.8500099,
+      "longitude": 75.2118073
+    },
+    {
+      "external_id": "500",
+      "name": "S B O A SCHOOL",
+      "latitude": 19.9103851,
+      "longitude": 75.3528671
+    },
+    {
+      "external_id": "501",
+      "name": "SAHAKARNAGAR CHOWK",
+      "latitude": 19.8642292,
+      "longitude": 75.3362808
+    },
+    {
+      "external_id": "502",
+      "name": "SAHAKARNAGAR CHOWK",
+      "latitude": 19.8633995,
+      "longitude": 75.3361969
+    },
+    {
+      "external_id": "503",
+      "name": "SAHAKARNAGAR",
+      "latitude": 19.864233,
+      "longitude": 75.3362732
+    },
+    {
+      "external_id": "504",
+      "name": "SAHAKARNAGAR",
+      "latitude": 19.8634033,
+      "longitude": 75.3361587
+    },
+    {
+      "external_id": "505",
+      "name": "SAHARA CITY",
+      "latitude": 19.8443356,
+      "longitude": 75.3944321
+    },
+    {
+      "external_id": "506",
+      "name": "SAHARA CITY",
+      "latitude": 19.8446407,
+      "longitude": 75.3945389
+    },
+    {
+      "external_id": "507",
+      "name": "SAHYOG NAGAR",
+      "latitude": 19.8618679,
+      "longitude": 75.3469315
+    },
+    {
+      "external_id": "508",
+      "name": "SAHYOG NAGAR",
+      "latitude": 19.8615284,
+      "longitude": 75.3469696
+    },
+    {
+      "external_id": "509",
+      "name": "SAI ENGINEERING COLLEGE",
+      "latitude": 20.0313072,
+      "longitude": 75.395752
+    },
+    {
+      "external_id": "510",
+      "name": "SAI ENGINEERING COLLEGE",
+      "latitude": 20.0311184,
+      "longitude": 75.3958359
+    },
+    {
+      "external_id": "511",
+      "name": "SAI MANDIR",
+      "latitude": 19.8624783,
+      "longitude": 75.4378433
+    },
+    {
+      "external_id": "512",
+      "name": "SAI MANDIR",
+      "latitude": 19.8627586,
+      "longitude": 75.4375763
+    },
+    {
+      "external_id": "513",
+      "name": "SAI MEDICAL",
+      "latitude": 19.8469238,
+      "longitude": 75.2556992
+    },
+    {
+      "external_id": "514",
+      "name": "SAI MEDICAL",
+      "latitude": 19.8470249,
+      "longitude": 75.2555924
+    },
+    {
+      "external_id": "515",
+      "name": "MAJNU HILL",
+      "latitude": 19.8958321,
+      "longitude": 75.3435669
+    },
+    {
+      "external_id": "516",
+      "name": "SALIM ALI LAKE",
+      "latitude": 19.899025,
+      "longitude": 75.3449554
+    },
+    {
+      "external_id": "517",
+      "name": "SAMBHAJI RAJE CHOWK",
+      "latitude": 19.8445644,
+      "longitude": 75.3344498
+    },
+    {
+      "external_id": "518",
+      "name": "SAMBHAJI RAJE CHOWK",
+      "latitude": 19.8448906,
+      "longitude": 75.3344803
+    },
+    {
+      "external_id": "519",
+      "name": "SANJAY NAGAR MUKUNDWADI",
+      "latitude": 19.8722324,
+      "longitude": 75.3803253
+    },
+    {
+      "external_id": "520",
+      "name": "SANJAY NAGAR MUKUNDWADI",
+      "latitude": 19.8724041,
+      "longitude": 75.3805542
+    },
+    {
+      "external_id": "521",
+      "name": "SANT KANHOPATRA CHOWK",
+      "latitude": 19.8501625,
+      "longitude": 75.2398682
+    },
+    {
+      "external_id": "522",
+      "name": "SANT KANHOPATRA CHOWK",
+      "latitude": 19.8502102,
+      "longitude": 75.23983
+    },
+    {
+      "external_id": "523",
+      "name": "SARA ELITO",
+      "latitude": 19.8467999,
+      "longitude": 75.2521133
+    },
+    {
+      "external_id": "524",
+      "name": "SARA ELITO",
+      "latitude": 19.8468895,
+      "longitude": 75.2523499
+    },
+    {
+      "external_id": "525",
+      "name": "SARA GAURAV SOCIETY",
+      "latitude": 19.8513145,
+      "longitude": 75.2448196
+    },
+    {
+      "external_id": "526",
+      "name": "SARA GAURAV SOCIETY",
+      "latitude": 19.8513966,
+      "longitude": 75.2447739
+    },
+    {
+      "external_id": "527",
+      "name": "SAROLA FATA",
+      "latitude": 20.009737,
+      "longitude": 75.3916702
+    },
+    {
+      "external_id": "528",
+      "name": "SAROLA FATA",
+      "latitude": 20.0096512,
+      "longitude": 75.3919525
+    },
+    {
+      "external_id": "529",
+      "name": "SATARA POLICE STATION",
+      "latitude": 19.8475151,
+      "longitude": 75.3334351
+    },
+    {
+      "external_id": "530",
+      "name": "SATARA POLICE STATION",
+      "latitude": 19.8475742,
+      "longitude": 75.3337631
+    },
+    {
+      "external_id": "531",
+      "name": "SATHE CHOWK",
+      "latitude": 19.8942661,
+      "longitude": 75.3362198
+    },
+    {
+      "external_id": "532",
+      "name": "SAVANGI BY PASS",
+      "latitude": 19.9497681,
+      "longitude": 75.3565979
+    },
+    {
+      "external_id": "533",
+      "name": "SAVANGI BY PASS",
+      "latitude": 19.9493942,
+      "longitude": 75.3566666
+    },
+    {
+      "external_id": "534",
+      "name": "SAVARKAR CHOWK",
+      "latitude": 19.878376,
+      "longitude": 75.3230896
+    },
+    {
+      "external_id": "535",
+      "name": "SAVARKAR CHOWK",
+      "latitude": 19.878191,
+      "longitude": 75.3231125
+    },
+    {
+      "external_id": "536",
+      "name": "SBI CHOWK",
+      "latitude": 19.8791847,
+      "longitude": 75.3656921
+    },
+    {
+      "external_id": "537",
+      "name": "SBI CHOWK",
+      "latitude": 19.8796978,
+      "longitude": 75.3650284
+    },
+    {
+      "external_id": "538",
+      "name": "SEEDS LTD",
+      "latitude": 19.9662476,
+      "longitude": 75.371933
+    },
+    {
+      "external_id": "539",
+      "name": "SEEDS LTD",
+      "latitude": 19.9661541,
+      "longitude": 75.3721008
+    },
+    {
+      "external_id": "540",
+      "name": "SEVALAL CHOWK",
+      "latitude": 19.8658791,
+      "longitude": 75.3631897
+    },
+    {
+      "external_id": "541",
+      "name": "SEVALAL CHOWK",
+      "latitude": 19.8657169,
+      "longitude": 75.3629379
+    },
+    {
+      "external_id": "542",
+      "name": "SEVEN HILLS",
+      "latitude": 19.8751984,
+      "longitude": 75.3520126
+    },
+    {
+      "external_id": "543",
+      "name": "SEVEN HILLS",
+      "latitude": 19.8752327,
+      "longitude": 75.3533783
+    },
+    {
+      "external_id": "544",
+      "name": "SFS SCHOOL",
+      "latitude": 19.8762226,
+      "longitude": 75.3470993
+    },
+    {
+      "external_id": "545",
+      "name": "SFS SCHOOL",
+      "latitude": 19.8760891,
+      "longitude": 75.3477402
+    },
+    {
+      "external_id": "546",
+      "name": "SHAHANOOR MIYA DARGA",
+      "latitude": 19.8578968,
+      "longitude": 75.3351898
+    },
+    {
+      "external_id": "547",
+      "name": "SHAHANOOR MIYA DARGA",
+      "latitude": 19.8583107,
+      "longitude": 75.3345871
+    },
+    {
+      "external_id": "548",
+      "name": "SHAHGUNJ",
+      "latitude": 19.8867035,
+      "longitude": 75.3375244
+    },
+    {
+      "external_id": "549",
+      "name": "SHANI ASHRAM CHOWK/JAKAT NAKA",
+      "latitude": 19.8650818,
+      "longitude": 75.4215851
+    },
+    {
+      "external_id": "550",
+      "name": "SHANI ASHRAM/JAKAT NAKA",
+      "latitude": 19.864872,
+      "longitude": 75.4209671
+    },
+    {
+      "external_id": "551",
+      "name": "SHANOORMIYA DARGA",
+      "latitude": 19.8580227,
+      "longitude": 75.3347168
+    },
+    {
+      "external_id": "552",
+      "name": "SHANOORMIYA DARGA",
+      "latitude": 19.8583717,
+      "longitude": 75.334343
+    },
+    {
+      "external_id": "553",
+      "name": "SHELI MEDHI PALANKENDRA",
+      "latitude": 19.8856506,
+      "longitude": 75.28759
+    },
+    {
+      "external_id": "554",
+      "name": "SHELI MEDHI PALANKENDRA",
+      "latitude": 19.885725,
+      "longitude": 75.2870941
+    },
+    {
+      "external_id": "555",
+      "name": "SHENDRA MIDC PHATA",
+      "latitude": 19.8670196,
+      "longitude": 75.4898834
+    },
+    {
+      "external_id": "556",
+      "name": "SHENDRA MIDC PHATA",
+      "latitude": 19.8672981,
+      "longitude": 75.4907837
+    },
+    {
+      "external_id": "557",
+      "name": "SHENDRA PHATA",
+      "latitude": 19.8654957,
+      "longitude": 75.4708481
+    },
+    {
+      "external_id": "558",
+      "name": "SHENDRA",
+      "latitude": 19.8656921,
+      "longitude": 75.4710922
+    },
+    {
+      "external_id": "559",
+      "name": "SHERNAPUR PHATA",
+      "latitude": 19.911026,
+      "longitude": 75.2381744
+    },
+    {
+      "external_id": "560",
+      "name": "SHERNAPUR PHATA",
+      "latitude": 19.9107666,
+      "longitude": 75.2380218
+    },
+    {
+      "external_id": "561",
+      "name": "SHIVAJI NAGAR",
+      "latitude": 19.8532867,
+      "longitude": 75.3511047
+    },
+    {
+      "external_id": "562",
+      "name": "SHIVAJI NAGAR",
+      "latitude": 19.8531475,
+      "longitude": 75.3514328
+    },
+    {
+      "external_id": "563",
+      "name": "SHIVDATTA PETROL PUMP",
+      "latitude": 19.8412952,
+      "longitude": 75.4169006
+    },
+    {
+      "external_id": "564",
+      "name": "SHIVDATTA PETROL PUMP",
+      "latitude": 19.8411408,
+      "longitude": 75.417038
+    },
+    {
+      "external_id": "565",
+      "name": "SHREE SHAKTIDHAM",
+      "latitude": 19.9091587,
+      "longitude": 75.2421799
+    },
+    {
+      "external_id": "566",
+      "name": "SHREE SHAKTIDHAM",
+      "latitude": 19.9089508,
+      "longitude": 75.2423706
+    },
+    {
+      "external_id": "567",
+      "name": "SHRI GANESH NAGAR",
+      "latitude": 19.8502617,
+      "longitude": 75.2501984
+    },
+    {
+      "external_id": "568",
+      "name": "SHRI GANESH NAGAR",
+      "latitude": 19.8500709,
+      "longitude": 75.2503433
+    },
+    {
+      "external_id": "569",
+      "name": "SHRI VIHAR",
+      "latitude": 19.8460999,
+      "longitude": 75.3535919
+    },
+    {
+      "external_id": "570",
+      "name": "SHRI VIHAR",
+      "latitude": 19.8459511,
+      "longitude": 75.3538971
+    },
+    {
+      "external_id": "571",
+      "name": "SHRIRAM CHOWK",
+      "latitude": 19.8707199,
+      "longitude": 75.335907
+    },
+    {
+      "external_id": "572",
+      "name": "DOODH DAIRY",
+      "latitude": 19.8747101,
+      "longitude": 75.3341599
+    },
+    {
+      "external_id": "573",
+      "name": "SHRIRAM FINANCE",
+      "latitude": 19.91465,
+      "longitude": 75.2338333
+    },
+    {
+      "external_id": "574",
+      "name": "SHRIRAM FINANCE",
+      "latitude": 19.9148369,
+      "longitude": 75.2338867
+    },
+    {
+      "external_id": "575",
+      "name": "SIEMENS CHOWK",
+      "latitude": 19.8478184,
+      "longitude": 75.2215881
+    },
+    {
+      "external_id": "576",
+      "name": "SIEMENS CHOWK/ NRB",
+      "latitude": 19.8483505,
+      "longitude": 75.2209854
+    },
+    {
+      "external_id": "577",
+      "name": "SILK MILL COLONY",
+      "latitude": 19.8541622,
+      "longitude": 75.3062134
+    },
+    {
+      "external_id": "578",
+      "name": "SILK MILL COLONY",
+      "latitude": 19.853899,
+      "longitude": 75.3068008
+    },
+    {
+      "external_id": "579",
+      "name": "SILLEKHANA",
+      "latitude": 19.8782387,
+      "longitude": 75.328682
+    },
+    {
+      "external_id": "580",
+      "name": "SILLEKHANA",
+      "latitude": 19.8784466,
+      "longitude": 75.3285141
+    },
+    {
+      "external_id": "581",
+      "name": "SONA MATA MANDIR",
+      "latitude": 19.8984508,
+      "longitude": 75.3590088
+    },
+    {
+      "external_id": "582",
+      "name": "SONA MATA MANDIR",
+      "latitude": 19.8984337,
+      "longitude": 75.3591614
+    },
+    {
+      "external_id": "583",
+      "name": "GUEST HOUSE",
+      "latitude": 19.8994217,
+      "longitude": 75.3114471
+    },
+    {
+      "external_id": "584",
+      "name": "SONERI MAHAL",
+      "latitude": 19.9005108,
+      "longitude": 75.3115463
+    },
+    {
+      "external_id": "585",
+      "name": "SOWBHAGYA CHOWK",
+      "latitude": 19.9082298,
+      "longitude": 75.3543549
+    },
+    {
+      "external_id": "586",
+      "name": "SOWBHAGYA CHOWK",
+      "latitude": 19.908205,
+      "longitude": 75.3542328
+    },
+    {
+      "external_id": "587",
+      "name": "SPORTS COMPLEX",
+      "latitude": 19.8589802,
+      "longitude": 75.3429184
+    },
+    {
+      "external_id": "588",
+      "name": "SPORTS COMPLEX",
+      "latitude": 19.8587532,
+      "longitude": 75.3428726
+    },
+    {
+      "external_id": "589",
+      "name": "SSC BOARD",
+      "latitude": 19.8688831,
+      "longitude": 75.3237762
+    },
+    {
+      "external_id": "590",
+      "name": "ST COLONY",
+      "latitude": 19.8727684,
+      "longitude": 75.374794
+    },
+    {
+      "external_id": "591",
+      "name": "ST COLONY",
+      "latitude": 19.8725643,
+      "longitude": 75.3747025
+    },
+    {
+      "external_id": "592",
+      "name": "ST DIVISIONAL OFFICE",
+      "latitude": 19.8763008,
+      "longitude": 75.3168945
+    },
+    {
+      "external_id": "593",
+      "name": "ST DIVISIONAL OFFICE",
+      "latitude": 19.8764305,
+      "longitude": 75.3171997
+    },
+    {
+      "external_id": "594",
+      "name": "STATION HQ ARMY CANT",
+      "latitude": 19.8785152,
+      "longitude": 75.2982025
+    },
+    {
+      "external_id": "595",
+      "name": "STATION HQ ARMY CANT",
+      "latitude": 19.8791637,
+      "longitude": 75.2976608
+    },
+    {
+      "external_id": "596",
+      "name": "SULIBHANJAN PHATA",
+      "latitude": 20.000782,
+      "longitude": 75.1893158
+    },
+    {
+      "external_id": "597",
+      "name": "SULIBHANJAN PHATA",
+      "latitude": 20.0007381,
+      "longitude": 75.1890564
+    },
+    {
+      "external_id": "598",
+      "name": "SUTGIRNI CHOWK",
+      "latitude": 19.8590717,
+      "longitude": 75.3458176
+    },
+    {
+      "external_id": "599",
+      "name": "SUTGIRNI CHOWK",
+      "latitude": 19.8594132,
+      "longitude": 75.345932
+    },
+    {
+      "external_id": "600",
+      "name": "SUTGIRNI CHOWK",
+      "latitude": 19.8588657,
+      "longitude": 75.3450088
+    },
+    {
+      "external_id": "601",
+      "name": "SUVASTU CHS",
+      "latitude": 19.8490791,
+      "longitude": 75.2350311
+    },
+    {
+      "external_id": "602",
+      "name": "SUVASTU CHS",
+      "latitude": 19.8490238,
+      "longitude": 75.2347641
+    },
+    {
+      "external_id": "603",
+      "name": "SWAMI SAMARTH CHOWK",
+      "latitude": 19.8426571,
+      "longitude": 75.2370453
+    },
+    {
+      "external_id": "604",
+      "name": "SWAMI SAMARTH CHOWK",
+      "latitude": 19.8425293,
+      "longitude": 75.2369461
+    },
+    {
+      "external_id": "605",
+      "name": "ROSE GARDEN N-12",
+      "latitude": 19.9004612,
+      "longitude": 75.3485794
+    },
+    {
+      "external_id": "606",
+      "name": "T V CENTRE",
+      "latitude": 19.9024792,
+      "longitude": 75.3527603
+    },
+    {
+      "external_id": "607",
+      "name": "TISGAON FATA",
+      "latitude": 19.8670654,
+      "longitude": 75.2860489
+    },
+    {
+      "external_id": "608",
+      "name": "TISGAON FATA",
+      "latitude": 19.8672962,
+      "longitude": 75.285881
+    },
+    {
+      "external_id": "609",
+      "name": "TOLL NAKA",
+      "latitude": 19.9571838,
+      "longitude": 75.3649368
+    },
+    {
+      "external_id": "610",
+      "name": "TOLL NAKA",
+      "latitude": 19.9570789,
+      "longitude": 75.3651047
+    },
+    {
+      "external_id": "611",
+      "name": "TOLL NAKA BIDKIN",
+      "latitude": 19.7687912,
+      "longitude": 75.2898865
+    },
+    {
+      "external_id": "612",
+      "name": "TOLL NAKA BIDKIN",
+      "latitude": 19.7687073,
+      "longitude": 75.2900925
+    },
+    {
+      "external_id": "613",
+      "name": "TOLL NAKA KARMAD",
+      "latitude": 19.8669033,
+      "longitude": 75.5053329
+    },
+    {
+      "external_id": "614",
+      "name": "TOLL NAKA KARMAD",
+      "latitude": 19.867033,
+      "longitude": 75.5049744
+    },
+    {
+      "external_id": "615",
+      "name": "TRIMURTI CHOWK",
+      "latitude": 19.8458023,
+      "longitude": 75.2390747
+    },
+    {
+      "external_id": "616",
+      "name": "TRIMURTI CHOWK",
+      "latitude": 19.8456955,
+      "longitude": 75.2389221
+    },
+    {
+      "external_id": "617",
+      "name": "UNITED BREWERIES",
+      "latitude": 19.8313465,
+      "longitude": 75.201004
+    },
+    {
+      "external_id": "618",
+      "name": "DR.AMBEDKAR LAW COLLEGE",
+      "latitude": 19.8901405,
+      "longitude": 75.3125534
+    },
+    {
+      "external_id": "619",
+      "name": "VADGAON KHOLATI PHATA (SHIVAJI CHOWK)",
+      "latitude": 19.8496552,
+      "longitude": 75.2375565
+    },
+    {
+      "external_id": "620",
+      "name": "VADGAON KHOLATI PHATA( SHIVAJI CHOWK )",
+      "latitude": 19.8492432,
+      "longitude": 75.2369003
+    },
+    {
+      "external_id": "621",
+      "name": "VADGAON PHATA",
+      "latitude": 19.8464012,
+      "longitude": 75.2416763
+    },
+    {
+      "external_id": "622",
+      "name": "VADGAON PHATA",
+      "latitude": 19.8463306,
+      "longitude": 75.2415619
+    },
+    {
+      "external_id": "623",
+      "name": "VARUD PHATA",
+      "latitude": 19.8644238,
+      "longitude": 75.4575577
+    },
+    {
+      "external_id": "624",
+      "name": "VARUD PHATA",
+      "latitude": 19.8642178,
+      "longitude": 75.4573898
+    },
+    {
+      "external_id": "625",
+      "name": "VASANTRAO NAIK COLLEGE",
+      "latitude": 19.8745403,
+      "longitude": 75.3627472
+    },
+    {
+      "external_id": "626",
+      "name": "VASANTRAO NAIK COLLEGE",
+      "latitude": 19.8745613,
+      "longitude": 75.3643723
+    },
+    {
+      "external_id": "627",
+      "name": "VETERNARY HOSPITAL",
+      "latitude": 19.8842983,
+      "longitude": 75.3206863
+    },
+    {
+      "external_id": "628",
+      "name": "ANJALI TALKIES",
+      "latitude": 19.8844795,
+      "longitude": 75.3228149
+    },
+    {
+      "external_id": "629",
+      "name": "VIDHYA PRABHODHAN SCHOOL",
+      "latitude": 19.8911762,
+      "longitude": 75.2783203
+    },
+    {
+      "external_id": "630",
+      "name": "VIDIOCON /DHARAM KATA/ HP P PUMP",
+      "latitude": 19.7500572,
+      "longitude": 75.2906876
+    },
+    {
+      "external_id": "631",
+      "name": "VIDIOCON /DHARAM KATA/ HP P PUMP",
+      "latitude": 19.7498989,
+      "longitude": 75.2909698
+    },
+    {
+      "external_id": "632",
+      "name": "VIDYA PRABHODHAN SCHOOL",
+      "latitude": 19.8913384,
+      "longitude": 75.2781448
+    },
+    {
+      "external_id": "633",
+      "name": "VIJAY NAGAR",
+      "latitude": 19.8223,
+      "longitude": 75.2823563
+    },
+    {
+      "external_id": "634",
+      "name": "VIJAY NAGAR",
+      "latitude": 19.8220577,
+      "longitude": 75.282608
+    },
+    {
+      "external_id": "635",
+      "name": "VITS HOTEL",
+      "latitude": 19.8633614,
+      "longitude": 75.3159637
+    },
+    {
+      "external_id": "636",
+      "name": "VITS HOTEL",
+      "latitude": 19.8633614,
+      "longitude": 75.3159637
+    },
+    {
+      "external_id": "637",
+      "name": "VRIDDHA ASHRAM",
+      "latitude": 19.820261,
+      "longitude": 75.2893143
+    },
+    {
+      "external_id": "638",
+      "name": "VRIDDHA ASHRAM",
+      "latitude": 19.8202801,
+      "longitude": 75.2891693
+    },
+    {
+      "external_id": "639",
+      "name": "VRIDHAWAN RESTAURANT",
+      "latitude": 19.9882755,
+      "longitude": 75.3861237
+    },
+    {
+      "external_id": "640",
+      "name": "VRIDHAWAN RESTAURANT",
+      "latitude": 19.9881973,
+      "longitude": 75.3862915
+    },
+    {
+      "external_id": "641",
+      "name": "WALMI",
+      "latitude": 19.8278732,
+      "longitude": 75.2898178
+    },
+    {
+      "external_id": "642",
+      "name": "WALMI NAKA",
+      "latitude": 19.8255634,
+      "longitude": 75.2899628
+    },
+    {
+      "external_id": "643",
+      "name": "WALMI NAKA",
+      "latitude": 19.8254547,
+      "longitude": 75.2899017
+    },
+    {
+      "external_id": "644",
+      "name": "WALUJ POLICE STATION",
+      "latitude": 19.7972107,
+      "longitude": 75.2253876
+    },
+    {
+      "external_id": "645",
+      "name": "WALUJ POLICE STATION",
+      "latitude": 19.7973404,
+      "longitude": 75.2252579
+    },
+    {
+      "external_id": "646",
+      "name": "WIDA FATA",
+      "latitude": 20.0584125,
+      "longitude": 75.4043884
+    },
+    {
+      "external_id": "647",
+      "name": "WIDA FATA",
+      "latitude": 20.058321,
+      "longitude": 75.404602
+    },
+    {
+      "external_id": "648",
+      "name": "WIPRO INDUSTRIES",
+      "latitude": 19.836092,
+      "longitude": 75.2002106
+    },
+    {
+      "external_id": "649",
+      "name": "WIPRO INDUSTRIES",
+      "latitude": 19.8360538,
+      "longitude": 75.2003861
+    },
+    {
+      "external_id": "650",
+      "name": "WOCKHARDT",
+      "latitude": 19.8876667,
+      "longitude": 75.3651505
+    },
+    {
+      "external_id": "651",
+      "name": "WOCKHARDT",
+      "latitude": 19.8874626,
+      "longitude": 75.3653488
+    },
+    {
+      "external_id": "652",
+      "name": "YOGIRAJ HANSTIRTH CHOWK",
+      "latitude": 19.8507137,
+      "longitude": 75.3330002
+    },
+    {
+      "external_id": "653",
+      "name": "YOGIRAJ HANSTIRTH CHOWK",
+      "latitude": 19.8505936,
+      "longitude": 75.3336334
+    },
+    {
+      "external_id": "654",
+      "name": "YOGIRAJ HANSTRITH CHOWK",
+      "latitude": 19.8505516,
+      "longitude": 75.33255
+    },
+    {
+      "external_id": "655",
+      "name": "YZ FORD / HEENA NAGAR",
+      "latitude": 19.8662434,
+      "longitude": 75.4141159
+    },
+    {
+      "external_id": "656",
+      "name": "YZ FORD/HEENA NAGAR",
+      "latitude": 19.8661289,
+      "longitude": 75.414093
+    },
+    {
+      "external_id": "657",
+      "name": "ZALTA PHATA",
+      "latitude": 19.8390446,
+      "longitude": 75.4251785
+    },
+    {
+      "external_id": "658",
+      "name": "ZALTA PHATA",
+      "latitude": 19.8393574,
+      "longitude": 75.4250565
+    },
+    {
+      "external_id": "659",
+      "name": "ZILLA PARISHAD",
+      "latitude": 19.8847084,
+      "longitude": 75.3258514
+    },
+    {
+      "external_id": "660",
+      "name": "VETERNARY HOSPITAL",
+      "latitude": 19.8845196,
+      "longitude": 75.3209076
+    },
+    {
+      "external_id": "661",
+      "name": "A S CLUB",
+      "latitude": 19.8464584,
+      "longitude": 75.2649918
+    },
+    {
+      "external_id": "662",
+      "name": "QUAZIWADA",
+      "latitude": 19.8907223,
+      "longitude": 75.3217239
+    },
+    {
+      "external_id": "663",
+      "name": "ICEE COLLEGE",
+      "latitude": 19.8157501,
+      "longitude": 75.2389526
+    },
+    {
+      "external_id": "664",
+      "name": "ICEE COLLEGE",
+      "latitude": 19.8153305,
+      "longitude": 75.2390289
+    },
+    {
+      "external_id": "665",
+      "name": "HINDUSTAN AWAS GATE",
+      "latitude": 19.8204308,
+      "longitude": 75.2788773
+    },
+    {
+      "external_id": "666",
+      "name": "HINDUSTAN AWAS GATE",
+      "latitude": 19.820343,
+      "longitude": 75.2788238
+    },
+    {
+      "external_id": "667",
+      "name": "MAHANUBHAV ASHRAM",
+      "latitude": 19.854826,
+      "longitude": 75.3027878
+    },
+    {
+      "external_id": "668",
+      "name": "HOTEL PANCHAVATI",
+      "latitude": 19.8723373,
+      "longitude": 75.3141556
+    },
+    {
+      "external_id": "669",
+      "name": "POLICE COMMISSIONER OFFICE",
+      "latitude": 19.8848324,
+      "longitude": 75.3175964
+    },
+    {
+      "external_id": "670",
+      "name": "GAJANAN MAHARAJ MANDIR",
+      "latitude": 19.8683128,
+      "longitude": 75.3505478
+    },
+    {
+      "external_id": "671",
+      "name": "SEVEN HILL",
+      "latitude": 19.8747368,
+      "longitude": 75.3524628
+    },
+    {
+      "external_id": "672",
+      "name": "AYODHYA NAGARI",
+      "latitude": 19.8666973,
+      "longitude": 75.3114853
+    },
+    {
+      "external_id": "673",
+      "name": "AYODHYA NAGARI",
+      "latitude": 19.8664551,
+      "longitude": 75.311264
+    },
+    {
+      "external_id": "674",
+      "name": "MAHADEV MANDIR",
+      "latitude": 19.8440857,
+      "longitude": 75.237236
+    },
+    {
+      "external_id": "675",
+      "name": "MAHADEV MANDIR",
+      "latitude": 19.8439999,
+      "longitude": 75.2373352
+    },
+    {
+      "external_id": "676",
+      "name": "GOPAL TEA",
+      "latitude": 19.8705521,
+      "longitude": 75.3270493
+    },
+    {
+      "external_id": "677",
+      "name": "SSC BOARD",
+      "latitude": 19.8689346,
+      "longitude": 75.3235855
+    },
+    {
+      "external_id": "678",
+      "name": "VITS HOTEL",
+      "latitude": 19.8634701,
+      "longitude": 75.3157883
+    },
+    {
+      "external_id": "679",
+      "name": "KRANTI CHOWK",
+      "latitude": 19.8727131,
+      "longitude": 75.3285599
+    },
+    {
+      "external_id": "680",
+      "name": "KRANTI CHOWK",
+      "latitude": 19.8739185,
+      "longitude": 75.3283768
+    },
+    {
+      "external_id": "681",
+      "name": "S B O A SCHOOL",
+      "latitude": 19.9103394,
+      "longitude": 75.3532562
+    },
+    {
+      "external_id": "682",
+      "name": "COLLECTOR OFFICE",
+      "latitude": 19.8937321,
+      "longitude": 75.3369141
+    },
+    {
+      "external_id": "683",
+      "name": "COLLECTOR OFFICE",
+      "latitude": 19.8936958,
+      "longitude": 75.3370895
+    },
+    {
+      "external_id": "684",
+      "name": "HIMAYAT BAG",
+      "latitude": 19.9026318,
+      "longitude": 75.3407364
+    },
+    {
+      "external_id": "685",
+      "name": "JATWADA T POINT",
+      "latitude": 19.9131374,
+      "longitude": 75.3493881
+    },
+    {
+      "external_id": "686",
+      "name": "SILLEKHANA",
+      "latitude": 19.8781567,
+      "longitude": 75.3284378
+    },
+    {
+      "external_id": "687",
+      "name": "AMKHAS MAIDAN",
+      "latitude": 19.8920708,
+      "longitude": 75.3272781
+    },
+    {
+      "external_id": "688",
+      "name": "TOWN HALL",
+      "latitude": 19.8917255,
+      "longitude": 75.3246918
+    },
+    {
+      "external_id": "689",
+      "name": "TOWN HALL",
+      "latitude": 19.8918285,
+      "longitude": 75.3246841
+    },
+    {
+      "external_id": "690",
+      "name": "NAUBAT DARWAZA",
+      "latitude": 19.8933144,
+      "longitude": 75.3294449
+    },
+    {
+      "external_id": "691",
+      "name": "NAUBAT DARWAZA",
+      "latitude": 19.8931732,
+      "longitude": 75.3294678
+    },
+    {
+      "external_id": "692",
+      "name": "JAY TOWER",
+      "latitude": 19.8672695,
+      "longitude": 75.3188858
+    },
+    {
+      "external_id": "693",
+      "name": "JAY TOWER",
+      "latitude": 19.867136,
+      "longitude": 75.3190002
+    },
+    {
+      "external_id": "694",
+      "name": "WALUJ",
+      "latitude": 19.7978516,
+      "longitude": 75.2261963
+    },
+    {
+      "external_id": "695",
+      "name": "WALUJ",
+      "latitude": 19.7979775,
+      "longitude": 75.2260742
+    },
+    {
+      "external_id": "696",
+      "name": "BABA PETROL PUMP",
+      "latitude": 19.8741531,
+      "longitude": 75.3153915
+    },
+    {
+      "external_id": "697",
+      "name": "T V CENTRE",
+      "latitude": 19.9022007,
+      "longitude": 75.3527298
+    },
+    {
+      "external_id": "698",
+      "name": "WARUD FATA",
+      "latitude": 19.8642979,
+      "longitude": 75.4574661
+    },
+    {
+      "external_id": "699",
+      "name": "ABDIMANDI (GANPATI MANDIR)",
+      "latitude": 19.9367905,
+      "longitude": 75.2263565
+    },
+    {
+      "external_id": "700",
+      "name": "ABDILMANDI (GANPATI MANDIR)",
+      "latitude": 19.9367886,
+      "longitude": 75.2264175
+    },
+    {
+      "external_id": "701",
+      "name": "ASIAD COLONY",
+      "latitude": 19.8486023,
+      "longitude": 75.3708496
+    },
+    {
+      "external_id": "702",
+      "name": "AZAD CHOWK",
+      "latitude": 19.8877354,
+      "longitude": 75.354393
+    },
+    {
+      "external_id": "703",
+      "name": "AZAD CHOWK",
+      "latitude": 19.8880882,
+      "longitude": 75.3542633
+    },
+    {
+      "external_id": "704",
+      "name": "BALAPUR PHATA",
+      "latitude": 19.8473034,
+      "longitude": 75.3774185
+    },
+    {
+      "external_id": "705",
+      "name": "BALAPUR PHATA",
+      "latitude": 19.8473778,
+      "longitude": 75.3777618
+    },
+    {
+      "external_id": "706",
+      "name": "BHADRA MAROTI  ST STAND",
+      "latitude": 20.0108929,
+      "longitude": 75.196373
+    },
+    {
+      "external_id": "707",
+      "name": "BHAGVANBABA  NAGAR/BALASAHEB THACKEREY CHOWK ROAD",
+      "latitude": 19.8468666,
+      "longitude": 75.3797913
+    },
+    {
+      "external_id": "708",
+      "name": "BHAGVANBABA  NAGAR/BALASAHEB THACKEREY CHOWK ROAD",
+      "latitude": 19.8470669,
+      "longitude": 75.3797073
+    },
+    {
+      "external_id": "709",
+      "name": "FULUMBRI X",
+      "latitude": 20.0118694,
+      "longitude": 75.1955414
+    },
+    {
+      "external_id": "710",
+      "name": "FULUMBRI X",
+      "latitude": 20.0118484,
+      "longitude": 75.195282
+    },
+    {
+      "external_id": "711",
+      "name": "KARMAD GAON",
+      "latitude": 19.8673687,
+      "longitude": 75.5408096
+    },
+    {
+      "external_id": "712",
+      "name": "KARMAD GAON",
+      "latitude": 19.8674488,
+      "longitude": 75.5407486
+    },
+    {
+      "external_id": "713",
+      "name": "MARGALA B VIHAR",
+      "latitude": 19.9713592,
+      "longitude": 75.2173691
+    },
+    {
+      "external_id": "714",
+      "name": "MARGALA B VIHAR",
+      "latitude": 19.9713154,
+      "longitude": 75.2173614
+    },
+    {
+      "external_id": "715",
+      "name": "MGM HOSPITAL",
+      "latitude": 19.8775559,
+      "longitude": 75.353447
+    },
+    {
+      "external_id": "716",
+      "name": "MGM HOSPITAL",
+      "latitude": 19.8774071,
+      "longitude": 75.3532562
+    },
+    {
+      "external_id": "717",
+      "name": "MUKUNDWADI RLY STN",
+      "latitude": 19.8596096,
+      "longitude": 75.3672867
+    },
+    {
+      "external_id": "718",
+      "name": "MUKUNDWADI RLY STN",
+      "latitude": 19.8596382,
+      "longitude": 75.3671265
+    },
+    {
+      "external_id": "719",
+      "name": "N3 CORNER",
+      "latitude": 19.8706341,
+      "longitude": 75.3602524
+    },
+    {
+      "external_id": "720",
+      "name": "N3 CORNER",
+      "latitude": 19.8705692,
+      "longitude": 75.3601303
+    },
+    {
+      "external_id": "721",
+      "name": "NAVJIVAN COLONY/ SIDDHARTH NAGAR",
+      "latitude": 19.9059982,
+      "longitude": 75.3506012
+    },
+    {
+      "external_id": "722",
+      "name": "NAVJIVAN COLONY/ SIDDHARTH NAGAR",
+      "latitude": 19.9064102,
+      "longitude": 75.3503723
+    },
+    {
+      "external_id": "723",
+      "name": "S P OFFICE",
+      "latitude": 19.8988228,
+      "longitude": 75.3535614
+    },
+    {
+      "external_id": "724",
+      "name": "S P OFFICE",
+      "latitude": 19.8989677,
+      "longitude": 75.3537903
+    },
+    {
+      "external_id": "725",
+      "name": "SAVATA CHOWK",
+      "latitude": 19.8625545,
+      "longitude": 75.3675461
+    },
+    {
+      "external_id": "726",
+      "name": "SAVATA CHOWK",
+      "latitude": 19.8625984,
+      "longitude": 75.3674469
+    },
+    {
+      "external_id": "727",
+      "name": "SHULIBHANJAN FATA",
+      "latitude": 20.0008297,
+      "longitude": 75.1890717
+    },
+    {
+      "external_id": "728",
+      "name": "SHULIBHANJAN FATA",
+      "latitude": 20.0007858,
+      "longitude": 75.1890335
+    },
+    {
+      "external_id": "729",
+      "name": "KHULTABAD BUS STAND 1",
+      "latitude": 20.0107975,
+      "longitude": 75.1959305
+    },
+    {
+      "external_id": "730",
+      "name": "VISWKARMA HOUSING SOCIETY",
+      "latitude": 19.8926372,
+      "longitude": 75.3540649
+    },
+    {
+      "external_id": "731",
+      "name": "VISWKARMA HOUSING SOCIETY",
+      "latitude": 19.8925266,
+      "longitude": 75.3542633
+    },
+    {
+      "external_id": "732",
+      "name": "WARUD FATA",
+      "latitude": 19.8644028,
+      "longitude": 75.4574814
+    },
+    {
+      "external_id": "733",
+      "name": "X ROAD T -POINT",
+      "latitude": 20.0094662,
+      "longitude": 75.1864395
+    },
+    {
+      "external_id": "734",
+      "name": "X ROAD T -POINT",
+      "latitude": 20.0094242,
+      "longitude": 75.186203
+    },
+    {
+      "external_id": "735",
+      "name": "BHAUSINGH PURA",
+      "latitude": 19.896738,
+      "longitude": 75.2951355
+    },
+    {
+      "external_id": "736",
+      "name": "BUDDHA VIHAR",
+      "latitude": 19.8961296,
+      "longitude": 75.2973785
+    },
+    {
+      "external_id": "737",
+      "name": "BUDDHA VIHAR",
+      "latitude": 19.8962174,
+      "longitude": 75.2973938
+    },
+    {
+      "external_id": "738",
+      "name": "SANGITA COLONY",
+      "latitude": 19.8918171,
+      "longitude": 75.3014069
+    },
+    {
+      "external_id": "739",
+      "name": "SANGITA COLONY",
+      "latitude": 19.8918858,
+      "longitude": 75.3014603
+    },
+    {
+      "external_id": "740",
+      "name": "MAHATMA PHULE SMRUTIS",
+      "latitude": 19.8895931,
+      "longitude": 75.3016128
+    },
+    {
+      "external_id": "741",
+      "name": "MAHATMA PHULE SMRUTIS",
+      "latitude": 19.8894291,
+      "longitude": 75.3019028
+    },
+    {
+      "external_id": "742",
+      "name": "S U P S SCHOOL",
+      "latitude": 19.8885155,
+      "longitude": 75.3053436
+    },
+    {
+      "external_id": "743",
+      "name": "S U P S SCHOOL",
+      "latitude": 19.8885555,
+      "longitude": 75.3053894
+    },
+    {
+      "external_id": "744",
+      "name": "LITTLE FLOWER SCHOOL",
+      "latitude": 19.8847198,
+      "longitude": 75.3085785
+    },
+    {
+      "external_id": "745",
+      "name": "LITTLE FLOWER SCHOOL",
+      "latitude": 19.8848305,
+      "longitude": 75.3086472
+    },
+    {
+      "external_id": "746",
+      "name": "LAXMI COLONY",
+      "latitude": 19.8843365,
+      "longitude": 75.3115234
+    },
+    {
+      "external_id": "747",
+      "name": "LAXMI COLONY",
+      "latitude": 19.8844051,
+      "longitude": 75.3117676
+    },
+    {
+      "external_id": "748",
+      "name": "BARAPULLA GATE",
+      "latitude": 19.8836975,
+      "longitude": 75.3142166
+    },
+    {
+      "external_id": "749",
+      "name": "BARAPULLA GATE",
+      "latitude": 19.8837738,
+      "longitude": 75.3143234
+    },
+    {
+      "external_id": "750",
+      "name": "JAYSINGHPURA",
+      "latitude": 19.8944797,
+      "longitude": 75.3158417
+    },
+    {
+      "external_id": "751",
+      "name": "JAYSINGHPURA",
+      "latitude": 19.8943386,
+      "longitude": 75.3157883
+    },
+    {
+      "external_id": "752",
+      "name": "BEGUMPURA",
+      "latitude": 19.8944797,
+      "longitude": 75.3173904
+    },
+    {
+      "external_id": "753",
+      "name": "BEGUMPURA",
+      "latitude": 19.8943558,
+      "longitude": 75.3173904
+    },
+    {
+      "external_id": "754",
+      "name": "MAHADEV MANDIR 1",
+      "latitude": 19.8964081,
+      "longitude": 75.3191223
+    },
+    {
+      "external_id": "755",
+      "name": "MAHADEV MANDIR 1",
+      "latitude": 19.8963547,
+      "longitude": 75.3192749
+    },
+    {
+      "external_id": "756",
+      "name": "BIBI KA MAKBARA",
+      "latitude": 19.8988132,
+      "longitude": 75.3195114
+    },
+    {
+      "external_id": "757",
+      "name": "BIBI KA MAKBARA",
+      "latitude": 19.8986073,
+      "longitude": 75.3198776
+    },
+    {
+      "external_id": "758",
+      "name": "PHADSINGPURA",
+      "latitude": 19.9010372,
+      "longitude": 75.3184128
+    },
+    {
+      "external_id": "759",
+      "name": "PHADSINGPURA",
+      "latitude": 19.9010143,
+      "longitude": 75.3184738
+    },
+    {
+      "external_id": "760",
+      "name": "VIDYUT COLONY",
+      "latitude": 19.9021149,
+      "longitude": 75.3184586
+    },
+    {
+      "external_id": "761",
+      "name": "VIDYUT COLONY",
+      "latitude": 19.9021702,
+      "longitude": 75.3185196
+    },
+    {
+      "external_id": "762",
+      "name": "PARVATI NAGAR",
+      "latitude": 19.9063606,
+      "longitude": 75.3182449
+    },
+    {
+      "external_id": "763",
+      "name": "PARVATI NAGAR",
+      "latitude": 19.9063358,
+      "longitude": 75.3183289
+    },
+    {
+      "external_id": "764",
+      "name": "GURU GANESH NAGAR",
+      "latitude": 19.9088688,
+      "longitude": 75.3177795
+    },
+    {
+      "external_id": "765",
+      "name": "GURU GANESH NAGAR",
+      "latitude": 19.9088707,
+      "longitude": 75.3178558
+    },
+    {
+      "external_id": "766",
+      "name": "NIPATNIRANJAN",
+      "latitude": 19.9105568,
+      "longitude": 75.3173904
+    },
+    {
+      "external_id": "767",
+      "name": "NIPATNIRANJAN",
+      "latitude": 19.9105835,
+      "longitude": 75.3174591
+    },
+    {
+      "external_id": "768",
+      "name": "HANUMAN TEKADI",
+      "latitude": 19.9135265,
+      "longitude": 75.3170776
+    },
+    {
+      "external_id": "769",
+      "name": "HANUMAN TEKADI",
+      "latitude": 19.9135418,
+      "longitude": 75.3171387
+    },
+    {
+      "external_id": "770",
+      "name": "AURANGABAD CAVES ( RIGHT )",
+      "latitude": 19.9201069,
+      "longitude": 75.3184967
+    },
+    {
+      "external_id": "771",
+      "name": "GHATI HOSPITAL",
+      "latitude": 19.8883209,
+      "longitude": 75.3176422
+    },
+    {
+      "external_id": "772",
+      "name": "GHATI HOSPITAL",
+      "latitude": 19.8882561,
+      "longitude": 75.3175888
+    },
+    {
+      "external_id": "773",
+      "name": "AVISHKAR COLONY",
+      "latitude": 19.8813877,
+      "longitude": 75.3605576
+    },
+    {
+      "external_id": "774",
+      "name": "AVISHKAR COLONY",
+      "latitude": 19.8813992,
+      "longitude": 75.3606949
+    },
+    {
+      "external_id": "775",
+      "name": "BAJRANG CHOWK",
+      "latitude": 19.8879337,
+      "longitude": 75.3601608
+    },
+    {
+      "external_id": "776",
+      "name": "BAJRANG CHOWK",
+      "latitude": 19.8878822,
+      "longitude": 75.3603592
+    },
+    {
+      "external_id": "777",
+      "name": "MANGESH GAS CHOWK",
+      "latitude": 19.8908539,
+      "longitude": 75.3597259
+    },
+    {
+      "external_id": "778",
+      "name": "MANGESH GAS CHOWK",
+      "latitude": 19.8905449,
+      "longitude": 75.3600006
+    },
+    {
+      "external_id": "779",
+      "name": "BALIRAM PATIL SCHOOL",
+      "latitude": 19.8960342,
+      "longitude": 75.3581772
+    },
+    {
+      "external_id": "780",
+      "name": "BALIRAM PATIL SCHOOL",
+      "latitude": 19.895956,
+      "longitude": 75.3582916
+    },
+    {
+      "external_id": "781",
+      "name": "GST BHAVAN",
+      "latitude": 19.879818,
+      "longitude": 75.3624573
+    },
+    {
+      "external_id": "782",
+      "name": "GST BHAVAN",
+      "latitude": 19.8796997,
+      "longitude": 75.3623276
+    },
+    {
+      "external_id": "783",
+      "name": "MILIND COLLEGE",
+      "latitude": 19.8873177,
+      "longitude": 75.3098679
+    },
+    {
+      "external_id": "784",
+      "name": "MILIND COLLEGE",
+      "latitude": 19.8872623,
+      "longitude": 75.3100586
+    },
+    {
+      "external_id": "785",
+      "name": "TV CENTER",
+      "latitude": 19.9028263,
+      "longitude": 75.3535004
+    },
+    {
+      "external_id": "786",
+      "name": "TV CENTER",
+      "latitude": 19.9026794,
+      "longitude": 75.3535767
+    },
+    {
+      "external_id": "787",
+      "name": "CHISTIYA CHOWK",
+      "latitude": 19.8800373,
+      "longitude": 75.3601685
+    },
+    {
+      "external_id": "788",
+      "name": "CHISTIYA CHOWK",
+      "latitude": 19.8798218,
+      "longitude": 75.3607101
+    },
+    {
+      "external_id": "789",
+      "name": "MILL CORNER",
+      "latitude": 19.8838177,
+      "longitude": 75.3165512
+    },
+    {
+      "external_id": "790",
+      "name": "MILL CORNER",
+      "latitude": 19.8836727,
+      "longitude": 75.316536
+    },
+    {
+      "external_id": "791",
+      "name": "CHIKALTHANA POLICE STATION",
+      "latitude": 19.8671036,
+      "longitude": 75.4096985
+    },
+    {
+      "external_id": "792",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.8696613,
+      "longitude": 75.3671265
+    },
+    {
+      "external_id": "793",
+      "name": "PAITHAN GATE",
+      "latitude": 19.8804951,
+      "longitude": 75.3290863
+    },
+    {
+      "external_id": "794",
+      "name": "PAITHAN GATE",
+      "latitude": 19.8805161,
+      "longitude": 75.3291931
+    },
+    {
+      "external_id": "795",
+      "name": "NIRALA BAZAAR",
+      "latitude": 19.880785,
+      "longitude": 75.3250427
+    },
+    {
+      "external_id": "796",
+      "name": "NIRALA BAZAAR",
+      "latitude": 19.8807163,
+      "longitude": 75.3252411
+    },
+    {
+      "external_id": "797",
+      "name": "KAMGHAR CHOWK",
+      "latitude": 19.8688221,
+      "longitude": 75.3671646
+    },
+    {
+      "external_id": "798",
+      "name": "UNIVERSITY GATE",
+      "latitude": 19.8922768,
+      "longitude": 75.3146973
+    },
+    {
+      "external_id": "799",
+      "name": "CENTRAL NAKA",
+      "latitude": 19.8831959,
+      "longitude": 75.3539047
+    },
+    {
+      "external_id": "800",
+      "name": "CENTRAL NAKA",
+      "latitude": 19.8833084,
+      "longitude": 75.3540115
+    },
+    {
+      "external_id": "801",
+      "name": "SBI CHOWK",
+      "latitude": 19.8791351,
+      "longitude": 75.3655319
+    },
+    {
+      "external_id": "802",
+      "name": "MAHANUBHAV ASHRAM",
+      "latitude": 19.8545055,
+      "longitude": 75.3024674
+    },
+    {
+      "external_id": "803",
+      "name": "AURANGPURA",
+      "latitude": 19.8828621,
+      "longitude": 75.3261871
+    },
+    {
+      "external_id": "804",
+      "name": "SEVEN HILLS",
+      "latitude": 19.8757896,
+      "longitude": 75.353157
+    },
+    {
+      "external_id": "805",
+      "name": "RAMA NAGAR BIDKIN",
+      "latitude": 19.7460671,
+      "longitude": 75.2920456
+    },
+    {
+      "external_id": "806",
+      "name": "RAMA NAGAR BIDKIN",
+      "latitude": 19.7461739,
+      "longitude": 75.2922134
+    },
+    {
+      "external_id": "807",
+      "name": "SAWARKAR CHOWK SP",
+      "latitude": 19.8953381,
+      "longitude": 75.3539963
+    },
+    {
+      "external_id": "808",
+      "name": "SAWARKAR CHOWK SP",
+      "latitude": 19.8952923,
+      "longitude": 75.3541794
+    },
+    {
+      "external_id": "809",
+      "name": "DEOLAI CHOWK",
+      "latitude": 19.8505745,
+      "longitude": 75.3519669
+    },
+    {
+      "external_id": "810",
+      "name": "TV CENTER",
+      "latitude": 19.9022408,
+      "longitude": 75.3533936
+    },
+    {
+      "external_id": "811",
+      "name": "SHAHAROOR MIYA DARGA",
+      "latitude": 19.8580437,
+      "longitude": 75.334053
+    },
+    {
+      "external_id": "812",
+      "name": "SHAHAROOR MIYA DARGA",
+      "latitude": 19.8581505,
+      "longitude": 75.3341599
+    },
+    {
+      "external_id": "813",
+      "name": "TRIMURTI CHOWK",
+      "latitude": 19.8701324,
+      "longitude": 75.3461151
+    },
+    {
+      "external_id": "814",
+      "name": "TRIMURTI CHOWK",
+      "latitude": 19.8703175,
+      "longitude": 75.3457107
+    },
+    {
+      "external_id": "815",
+      "name": "MILL CORNER",
+      "latitude": 19.8840466,
+      "longitude": 75.3175278
+    },
+    {
+      "external_id": "816",
+      "name": "MILL CORNER",
+      "latitude": 19.8842068,
+      "longitude": 75.3178177
+    },
+    {
+      "external_id": "817",
+      "name": "SUTGIRANI CHOWK",
+      "latitude": 19.8596249,
+      "longitude": 75.3458404
+    },
+    {
+      "external_id": "818",
+      "name": "MAHANUBHAV ASHRAM",
+      "latitude": 19.8552589,
+      "longitude": 75.3024063
+    },
+    {
+      "external_id": "819",
+      "name": "BABA PETROL PUMB TURN",
+      "latitude": 19.87397,
+      "longitude": 75.3152618
+    },
+    {
+      "external_id": "820",
+      "name": "SBI CHOWK",
+      "latitude": 19.8800068,
+      "longitude": 75.3652649
+    },
+    {
+      "external_id": "821",
+      "name": "PARSHWANATH CHOWK",
+      "latitude": 19.8970184,
+      "longitude": 75.359848
+    },
+    {
+      "external_id": "822",
+      "name": "FULAMBRI X ROAD",
+      "latitude": 20.0118122,
+      "longitude": 75.1955414
+    },
+    {
+      "external_id": "823",
+      "name": "FULAMBRI X ROAD",
+      "latitude": 20.0118275,
+      "longitude": 75.1952057
+    },
+    {
+      "external_id": "824",
+      "name": "ST- KHULTABAD BUS STOP",
+      "latitude": 20.008913,
+      "longitude": 75.1875076
+    },
+    {
+      "external_id": "825",
+      "name": "FULABRI X",
+      "latitude": 20.0094662,
+      "longitude": 75.1860962
+    },
+    {
+      "external_id": "827",
+      "name": "JAKAT NAKA",
+      "latitude": 19.8648739,
+      "longitude": 75.4211197
+    },
+    {
+      "external_id": "828",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8735275,
+      "longitude": 75.3670197
+    },
+    {
+      "external_id": "829",
+      "name": "CIDCO CHOWK",
+      "latitude": 19.8734551,
+      "longitude": 75.3668289
+    },
+    {
+      "external_id": "830",
+      "name": "SUTGIRNI CHOWK",
+      "latitude": 19.8596268,
+      "longitude": 75.3458404
+    },
+    {
+      "external_id": "831",
+      "name": "FULUMBRI X",
+      "latitude": 20.0094051,
+      "longitude": 75.1866913
+    },
+    {
+      "external_id": "832",
+      "name": "TV CENTRE",
+      "latitude": 19.9023666,
+      "longitude": 75.353508
+    },
+    {
+      "external_id": "833",
+      "name": "HARSUL T POINT",
+      "latitude": 19.9144936,
+      "longitude": 75.3524933
+    },
+    {
+      "external_id": "834",
+      "name": "SUTGIRNI CHOWK",
+      "latitude": 19.8594608,
+      "longitude": 75.3455048
+    },
+    {
+      "external_id": "835",
+      "name": "HANUMAN MANDIR N3",
+      "latitude": 19.8695469,
+      "longitude": 75.3654785
+    },
+    {
+      "external_id": "836",
+      "name": "HANUMAN MANDIR N3",
+      "latitude": 19.8697128,
+      "longitude": 75.3651733
+    },
+    {
+      "external_id": "837",
+      "name": "POWER HOUSE N3",
+      "latitude": 19.8701725,
+      "longitude": 75.3620224
+    },
+    {
+      "external_id": "838",
+      "name": "POWER HOUSE N3",
+      "latitude": 19.8702793,
+      "longitude": 75.3619843
+    },
+    {
+      "external_id": "839",
+      "name": "JUBLIEE PARK",
+      "latitude": 19.8875885,
+      "longitude": 75.3997726
+    },
+    {
+      "external_id": "840",
+      "name": "JUBLIEE PARK",
+      "latitude": 19.8875046,
+      "longitude": 75.3197479
+    },
+    {
+      "external_id": "841",
+      "name": "PANCHAKKI",
+      "latitude": 19.8898811,
+      "longitude": 75.3154144
+    },
+    {
+      "external_id": "842",
+      "name": "PANCHAKKI",
+      "latitude": 19.8899612,
+      "longitude": 75.3154221
+    },
+    {
+      "external_id": "843",
+      "name": "MUKUNDWADI DEPOT",
+      "latitude": 19.8732777,
+      "longitude": 75.3752365
+    },
+    {
+      "external_id": "844",
+      "name": "Hotel Panchvati",
+      "latitude": 19.8746052,
+      "longitude": 75.3115997
+    },
+    {
+      "external_id": "845",
+      "name": "NEHRU CHOWK CHAVANI",
+      "latitude": 19.882452,
+      "longitude": 75.3074951
+    },
+    {
+      "external_id": "846",
+      "name": "LITTLE FLOWER SCHOOL",
+      "latitude": 19.8850842,
+      "longitude": 75.3085403
+    },
+    {
+      "external_id": "847",
+      "name": "LITTLE FLOWER SCHOOL",
+      "latitude": 19.88517,
+      "longitude": 75.3083878
+    },
+    {
+      "external_id": "848",
+      "name": "GHANEGAON",
+      "latitude": 19.8612156,
+      "longitude": 75.2007523
+    },
+    {
+      "external_id": "849",
+      "name": "BHARAT NAGAR",
+      "latitude": 19.8597851,
+      "longitude": 75.2051697
+    },
+    {
+      "external_id": "850",
+      "name": "GRIND MASTER",
+      "latitude": 19.8570251,
+      "longitude": 75.2089081
+    },
+    {
+      "external_id": "851",
+      "name": "WOCKHARDT",
+      "latitude": 19.860569,
+      "longitude": 75.2116928
+    },
+    {
+      "external_id": "852",
+      "name": "CAN-PACK",
+      "latitude": 19.8598537,
+      "longitude": 75.2160645
+    },
+    {
+      "external_id": "853",
+      "name": "LIASONS",
+      "latitude": 19.859333,
+      "longitude": 75.2186661
+    },
+    {
+      "external_id": "854",
+      "name": "MYLAN",
+      "latitude": 19.8585606,
+      "longitude": 75.2225647
+    },
+    {
+      "external_id": "855",
+      "name": "PARAGON TYRES",
+      "latitude": 19.8557434,
+      "longitude": 75.2230911
+    },
+    {
+      "external_id": "856",
+      "name": "ZAMBD CHOWK",
+      "latitude": 19.8519154,
+      "longitude": 75.2222748
+    },
+    {
+      "external_id": "857",
+      "name": "OFFICERS MESS",
+      "latitude": 19.8761978,
+      "longitude": 75.3070755
+    },
+    {
+      "external_id": "858",
+      "name": "SIEMENS CHOWK",
+      "latitude": 19.8487034,
+      "longitude": 75.2213593
+    },
+    {
+      "external_id": "859",
+      "name": "ZAMBD CHOWK",
+      "latitude": 19.8525829,
+      "longitude": 75.222229
+    },
+    {
+      "external_id": "860",
+      "name": "PARAGON TYRES",
+      "latitude": 19.8584633,
+      "longitude": 75.2220917
+    },
+    {
+      "external_id": "861",
+      "name": "MYLAN",
+      "latitude": 19.8592224,
+      "longitude": 75.2182007
+    },
+    {
+      "external_id": "862",
+      "name": "LIASONS",
+      "latitude": 19.8592224,
+      "longitude": 75.2182007
+    },
+    {
+      "external_id": "863",
+      "name": "CAN-PACK",
+      "latitude": 19.8597412,
+      "longitude": 75.2154694
+    },
+    {
+      "external_id": "864",
+      "name": "WOCKHARDT",
+      "latitude": 19.8601284,
+      "longitude": 75.2135773
+    },
+    {
+      "external_id": "865",
+      "name": "GRIND MASTER",
+      "latitude": 19.8579159,
+      "longitude": 75.2098694
+    },
+    {
+      "external_id": "866",
+      "name": "BHARAT NAGAR",
+      "latitude": 19.859726,
+      "longitude": 75.2051468
+    },
+    {
+      "external_id": "867",
+      "name": "JAI BHAVANI NAGAR NAREGAON",
+      "latitude": 19.8922615,
+      "longitude": 75.3804932
+    },
+    {
+      "external_id": "868",
+      "name": "OFFICERS MESS",
+      "latitude": 19.8761978,
+      "longitude": 75.3070755
+    },
+    {
+      "external_id": "869",
+      "name": "PANCHVATI HOTEL",
+      "latitude": 19.8746605,
+      "longitude": 75.3113327
+    },
+    {
+      "external_id": "870",
+      "name": "OFFICERS MESS",
+      "latitude": 19.8760033,
+      "longitude": 75.3070831
+    },
+    {
+      "external_id": "871",
+      "name": "JAI BHAVANI NAGAR NAREGAON",
+      "latitude": 19.892065,
+      "longitude": 75.3800507
+    },
+    {
+      "external_id": "872",
+      "name": "KIRADPURA CHOWK",
+      "latitude": 19.8878784,
+      "longitude": 75.3435974
+    },
+    {
+      "external_id": "873",
+      "name": "RAHMANMIA COLONY",
+      "latitude": 19.8879356,
+      "longitude": 75.3522797
+    },
+    {
+      "external_id": "874",
+      "name": "NEHRU UDDYAN",
+      "latitude": 19.8879986,
+      "longitude": 75.3567657
+    },
+    {
+      "external_id": "875",
+      "name": "N7 POLICE STATION",
+      "latitude": 19.8932419,
+      "longitude": 75.3624039
+    },
+    {
+      "external_id": "876",
+      "name": "N7 POLICE STATION",
+      "latitude": 19.8931866,
+      "longitude": 75.3625717
+    },
+    {
+      "external_id": "877",
+      "name": "NEHRU UDDYAN",
+      "latitude": 19.8879147,
+      "longitude": 75.3567657
+    },
+    {
+      "external_id": "878",
+      "name": "RAHMANMIA COLONY",
+      "latitude": 19.887804,
+      "longitude": 75.3519669
+    },
+    {
+      "external_id": "879",
+      "name": "KIRADPURA CHOWK",
+      "latitude": 19.8880158,
+      "longitude": 75.3435898
+    },
+    {
+      "external_id": "880",
+      "name": "EKTA NAGAR",
+      "latitude": 19.9155083,
+      "longitude": 75.3445892
+    },
+    {
+      "external_id": "881",
+      "name": "GANESH SAHKARI GRUH NIRMAN SOCIETY",
+      "latitude": 19.9163322,
+      "longitude": 75.3431473
+    },
+    {
+      "external_id": "882",
+      "name": "HANIF NAGAR",
+      "latitude": 19.9221535,
+      "longitude": 75.335907
+    },
+    {
+      "external_id": "883",
+      "name": "EVEREST EDUCATION SOCIETY",
+      "latitude": 19.9370651,
+      "longitude": 75.320221
+    },
+    {
+      "external_id": "884",
+      "name": "OHAR",
+      "latitude": 19.9460945,
+      "longitude": 75.3139801
+    },
+    {
+      "external_id": "885",
+      "name": "UMRAVATI",
+      "latitude": 19.9474602,
+      "longitude": 75.3016892
+    },
+    {
+      "external_id": "886",
+      "name": "PULACHA TANDA",
+      "latitude": 19.9513817,
+      "longitude": 75.2964401
+    },
+    {
+      "external_id": "887",
+      "name": "JATWADA T POINT",
+      "latitude": 19.9558544,
+      "longitude": 75.2861939
+    },
+    {
+      "external_id": "888",
+      "name": "JATWADA",
+      "latitude": 19.9558544,
+      "longitude": 75.2861939
+    },
+    {
+      "external_id": "889",
+      "name": "PISADEVI",
+      "latitude": 19.9142017,
+      "longitude": 75.3872986
+    },
+    {
+      "external_id": "890",
+      "name": "PISADEVI CHOWK",
+      "latitude": 19.9142246,
+      "longitude": 75.3841782
+    },
+    {
+      "external_id": "891",
+      "name": "JAI HIND NAGAR",
+      "latitude": 19.9128189,
+      "longitude": 75.3823318
+    },
+    {
+      "external_id": "892",
+      "name": "VAISHALI DHABA",
+      "latitude": 19.9065113,
+      "longitude": 75.3719253
+    },
+    {
+      "external_id": "893",
+      "name": "VAISHALI DHABA",
+      "latitude": 19.9066677,
+      "longitude": 75.3719635
+    },
+    {
+      "external_id": "894",
+      "name": "JAI HIND NAGAR",
+      "latitude": 19.9129505,
+      "longitude": 75.3823318
+    },
+    {
+      "external_id": "895",
+      "name": "PISADEVI CHOWK",
+      "latitude": 19.9143429,
+      "longitude": 75.3842545
+    },
+    {
+      "external_id": "896",
+      "name": "JIJAUNAGAR/ASIAD COLONY",
+      "latitude": 19.8485699,
+      "longitude": 75.3708649
+    },
+    {
+      "external_id": "897",
+      "name": "BAMBAT NAGAR/MADHUBAN HOTEL",
+      "latitude": 19.8501739,
+      "longitude": 75.3624802
+    },
+    {
+      "external_id": "898",
+      "name": "BAMBAT NAGAR/MADHUBAN HOTEL",
+      "latitude": 19.8487377,
+      "longitude": 75.3708496
+    },
+    {
+      "external_id": "899",
+      "name": "JIJAUNAGAR/ASIAD COLONY",
+      "latitude": 19.8503819,
+      "longitude": 75.3622436
+    },
+    {
+      "external_id": "900",
+      "name": "VARAD GANESH MANDIR",
+      "latitude": 19.8785038,
+      "longitude": 75.318161
+    },
+    {
+      "external_id": "901",
+      "name": "VARAD GANESH MANDIR",
+      "latitude": 19.8786468,
+      "longitude": 75.3179932
+    },
+    {
+      "external_id": "902",
+      "name": "NAREGAON",
+      "latitude": 19.894146,
+      "longitude": 75.3914108
+    },
+    {
+      "external_id": "903",
+      "name": "ESI HOSPITAL",
+      "latitude": 19.8868256,
+      "longitude": 75.36866
+    },
+    {
+      "external_id": "904",
+      "name": "RAHMANMIA COLONY",
+      "latitude": 19.887804,
+      "longitude": 75.3519669
+    },
+    {
+      "external_id": "905",
+      "name": "KIRADPURA CHOWK",
+      "latitude": 19.8880158,
+      "longitude": 75.3435898
+    },
+    {
+      "external_id": "906",
+      "name": "KIRADPURA CHOWK",
+      "latitude": 19.8878784,
+      "longitude": 75.3435974
+    },
+    {
+      "external_id": "907",
+      "name": "RAHMANMIA COLONY",
+      "latitude": 19.8879356,
+      "longitude": 75.3522797
+    },
+    {
+      "external_id": "908",
+      "name": "ESI HOSPITAL",
+      "latitude": 19.8869286,
+      "longitude": 75.3690872
+    },
+    {
+      "external_id": "909",
+      "name": "JAI BHAVANI NAGAR NAREGAON",
+      "latitude": 19.8922615,
+      "longitude": 75.3804932
+    },
+    {
+      "external_id": "910",
+      "name": "JAI BHAVANI NAGAR NAREGAON",
+      "latitude": 19.892065,
+      "longitude": 75.3800507
+    },
+    {
+      "external_id": "911",
+      "name": "MIT CHOWK",
+      "latitude": 19.8518066,
+      "longitude": 75.3215561
+    },
+    {
+      "external_id": "912",
+      "name": "MIT COLLEGE",
+      "latitude": 19.8501644,
+      "longitude": 75.3222961
+    },
+    {
+      "external_id": "913",
+      "name": "SADANAND NAGAR",
+      "latitude": 19.8433933,
+      "longitude": 75.3237686
+    },
+    {
+      "external_id": "914",
+      "name": "HOLKAR CHOWK",
+      "latitude": 19.8417625,
+      "longitude": 75.3270493
+    },
+    {
+      "external_id": "915",
+      "name": "SATARA GAON",
+      "latitude": 19.8403854,
+      "longitude": 75.3268585
+    },
+    {
+      "external_id": "916",
+      "name": "SRPF MAIN GATE",
+      "latitude": 19.8349266,
+      "longitude": 75.327713
+    },
+    {
+      "external_id": "917",
+      "name": "SRPF CHECK POST",
+      "latitude": 19.8279076,
+      "longitude": 75.3277893
+    },
+    {
+      "external_id": "918",
+      "name": "SRPF STAFF QUARTERS",
+      "latitude": 19.824152,
+      "longitude": 75.3257599
+    },
+    {
+      "external_id": "919",
+      "name": "SRPF CHECK POST",
+      "latitude": 19.8280067,
+      "longitude": 75.3276672
+    },
+    {
+      "external_id": "920",
+      "name": "SRPF MAIN GATE",
+      "latitude": 19.8350639,
+      "longitude": 75.3276215
+    },
+    {
+      "external_id": "921",
+      "name": "SATARA GAON",
+      "latitude": 19.8394985,
+      "longitude": 75.3266296
+    },
+    {
+      "external_id": "922",
+      "name": "HOLKAR CHOWK",
+      "latitude": 19.8418617,
+      "longitude": 75.3267364
+    },
+    {
+      "external_id": "923",
+      "name": "SADANAND NAGAR",
+      "latitude": 19.843296,
+      "longitude": 75.3236847
+    },
+    {
+      "external_id": "924",
+      "name": "MIT COLLEGE",
+      "latitude": 19.8498802,
+      "longitude": 75.3222809
+    },
+    {
+      "external_id": "925",
+      "name": "MIT CHOWK",
+      "latitude": 19.8516846,
+      "longitude": 75.3215027
+    },
+    {
+      "external_id": "926",
+      "name": "CHETAK GHODA",
+      "latitude": 19.8668098,
+      "longitude": 75.341629
+    },
+    {
+      "external_id": "927",
+      "name": "CHETAK GHODA",
+      "latitude": 19.8666725,
+      "longitude": 75.3417053
+    },
+    {
+      "external_id": "928",
+      "name": "RAMAYANA CULTURAL HALL",
+      "latitude": 19.8662148,
+      "longitude": 75.3448334
+    },
+    {
+      "external_id": "929",
+      "name": "RAMAYANA CULTURAL HALL",
+      "latitude": 19.8660698,
+      "longitude": 75.3446732
+    },
+    {
+      "external_id": "930",
+      "name": "Test-1",
+      "latitude": 19.8859367,
+      "longitude": 75.3165436
+    },
+    {
+      "external_id": "931",
+      "name": "GODAVARI PUBLIC SCHOOL",
+      "latitude": 19.9034367,
+      "longitude": 75.3481598
+    },
+    {
+      "external_id": "932",
+      "name": "GODAVARI PUBLIC SCHOOL",
+      "latitude": 19.903511,
+      "longitude": 75.3480377
+    },
+    {
+      "external_id": "933",
+      "name": "AAPWADI",
+      "latitude": 19.9210682,
+      "longitude": 75.2493133
+    },
+    {
+      "external_id": "934",
+      "name": "SARA VAIBHAV",
+      "latitude": 19.9180641,
+      "longitude": 75.3399277
+    },
+    {
+      "external_id": "935",
+      "name": "SARA VAIBHAV",
+      "latitude": 19.9182415,
+      "longitude": 75.3399124
+    },
+    {
+      "external_id": "936",
+      "name": "SMRUTI BAN GARDEN",
+      "latitude": 19.9222832,
+      "longitude": 75.3358078
+    },
+    {
+      "external_id": "937",
+      "name": "SKODA BACK GATE",
+      "latitude": 19.8742619,
+      "longitude": 75.484848
+    },
+    {
+      "external_id": "938",
+      "name": "LIEBHERR",
+      "latitude": 19.8716202,
+      "longitude": 75.4810257
+    },
+    {
+      "external_id": "939",
+      "name": "POWERLITE",
+      "latitude": 19.8718243,
+      "longitude": 75.484787
+    },
+    {
+      "external_id": "940",
+      "name": "SKODA",
+      "latitude": 19.8724403,
+      "longitude": 75.4903107
+    },
+    {
+      "external_id": "941",
+      "name": "STERLITE",
+      "latitude": 19.8733597,
+      "longitude": 75.4846039
+    },
+    {
+      "external_id": "942",
+      "name": "HARMAN RESIDENCY",
+      "latitude": 19.8808155,
+      "longitude": 75.4844742
+    },
+    {
+      "external_id": "943",
+      "name": "TRUELIXIR",
+      "latitude": 19.8824062,
+      "longitude": 75.4848023
+    },
+    {
+      "external_id": "944",
+      "name": "SHENDRA BAN RUDHARI",
+      "latitude": 19.8824711,
+      "longitude": 75.4863434
+    },
+    {
+      "external_id": "945",
+      "name": "HARMAN SHENDRABAN FATA",
+      "latitude": 19.882658,
+      "longitude": 75.4893951
+    },
+    {
+      "external_id": "946",
+      "name": "GREAVES",
+      "latitude": 19.8806896,
+      "longitude": 75.4898453
+    },
+    {
+      "external_id": "947",
+      "name": "SIEMENS",
+      "latitude": 19.8791084,
+      "longitude": 75.4901962
+    },
+    {
+      "external_id": "948",
+      "name": "SIEMENS",
+      "latitude": 19.877697,
+      "longitude": 75.489975
+    },
+    {
+      "external_id": "949",
+      "name": "WOCKHARDT SCHOOL",
+      "latitude": 19.8792458,
+      "longitude": 75.4928055
+    },
+    {
+      "external_id": "950",
+      "name": "WOCKHARDT SCHOOL",
+      "latitude": 19.8790855,
+      "longitude": 75.4930801
+    },
+    {
+      "external_id": "951",
+      "name": "ULLAMANN LABORAORIES",
+      "latitude": 19.8794632,
+      "longitude": 75.4971085
+    },
+    {
+      "external_id": "952",
+      "name": "ULLAMANN LABORAORIES",
+      "latitude": 19.8792152,
+      "longitude": 75.4959259
+    },
+    {
+      "external_id": "953",
+      "name": "DIVYA MARATHI",
+      "latitude": 19.8796825,
+      "longitude": 75.5016403
+    },
+    {
+      "external_id": "954",
+      "name": "DIVYA MARATHI",
+      "latitude": 19.8795166,
+      "longitude": 75.501976
+    },
+    {
+      "external_id": "955",
+      "name": "METALYST",
+      "latitude": 19.879715,
+      "longitude": 75.5033417
+    },
+    {
+      "external_id": "956",
+      "name": "METALYST",
+      "latitude": 19.8796081,
+      "longitude": 75.5036392
+    },
+    {
+      "external_id": "957",
+      "name": "NRB",
+      "latitude": 19.8798962,
+      "longitude": 75.5060654
+    },
+    {
+      "external_id": "958",
+      "name": "NRB",
+      "latitude": 19.8797302,
+      "longitude": 75.50634
+    },
+    {
+      "external_id": "959",
+      "name": "PERKINS INDIA",
+      "latitude": 19.8803082,
+      "longitude": 75.5093231
+    },
+    {
+      "external_id": "960",
+      "name": "PERKINS INDIA",
+      "latitude": 19.8801517,
+      "longitude": 75.5095596
+    },
+    {
+      "external_id": "961",
+      "name": "AURIC POINT",
+      "latitude": 19.8792839,
+      "longitude": 75.5137711
+    },
+    {
+      "external_id": "962",
+      "name": "AURANGABAD LENI",
+      "latitude": 19.9154186,
+      "longitude": 75.3128433
+    },
+    {
+      "external_id": "963",
+      "name": "SAI RESIDENCY",
+      "latitude": 19.8418903,
+      "longitude": 75.2833862
+    },
+    {
+      "external_id": "964",
+      "name": "SAI RESIDENCY",
+      "latitude": 19.8420372,
+      "longitude": 75.2833786
+    },
+    {
+      "external_id": "965",
+      "name": "HOTEL PRABHU",
+      "latitude": 19.8405724,
+      "longitude": 75.2795715
+    },
+    {
+      "external_id": "966",
+      "name": "HOTEL PRABHU",
+      "latitude": 19.8406544,
+      "longitude": 75.2794037
+    },
+    {
+      "external_id": "967",
+      "name": "SOUTH CITY CHOWK",
+      "latitude": 19.8425522,
+      "longitude": 75.2672653
+    },
+    {
+      "external_id": "968",
+      "name": "SOUTH CITY CHOWK",
+      "latitude": 19.8421898,
+      "longitude": 75.2667007
+    },
+    {
+      "external_id": "969",
+      "name": "AJINKYATARA NURSERY",
+      "latitude": 19.8422108,
+      "longitude": 75.2903748
+    },
+    {
+      "external_id": "970",
+      "name": "GOKUL SWEETS",
+      "latitude": 19.8657703,
+      "longitude": 75.3644714
+    },
+    {
+      "external_id": "971",
+      "name": "Vadgaon Kaman",
+      "latitude": 19.8465576,
+      "longitude": 75.2416992
+    },
+    {
+      "external_id": "972",
+      "name": "AANAND GATE",
+      "latitude": 19.8486977,
+      "longitude": 75.2395935
+    },
+    {
+      "external_id": "973",
+      "name": "CSM CHOWK",
+      "latitude": 19.8496494,
+      "longitude": 75.2372284
+    },
+    {
+      "external_id": "974",
+      "name": "J M CHOWK",
+      "latitude": 19.8524418,
+      "longitude": 75.2358856
+    },
+    {
+      "external_id": "975",
+      "name": "SHIV MANDIR",
+      "latitude": 19.8539677,
+      "longitude": 75.2351074
+    },
+    {
+      "external_id": "976",
+      "name": "TALAV",
+      "latitude": 19.8577557,
+      "longitude": 75.2317963
+    },
+    {
+      "external_id": "977",
+      "name": "AE",
+      "latitude": 19.8605919,
+      "longitude": 75.2311401
+    },
+    {
+      "external_id": "978",
+      "name": "S B DARGA",
+      "latitude": 19.8638096,
+      "longitude": 75.2291641
+    },
+    {
+      "external_id": "979",
+      "name": "SPS",
+      "latitude": 19.8666534,
+      "longitude": 75.2268677
+    },
+    {
+      "external_id": "980",
+      "name": "Sajapur",
+      "latitude": 19.8680668,
+      "longitude": 75.2248535
+    },
+    {
+      "external_id": "981",
+      "name": "PARIJAT NAGAR",
+      "latitude": 19.8637257,
+      "longitude": 75.3645172
+    },
+    {
+      "external_id": "982",
+      "name": "SANT GADAGE BABA CHOWK",
+      "latitude": 19.8618641,
+      "longitude": 75.3642578
+    },
+    {
+      "external_id": "983",
+      "name": "NAVNATH MAHARAJ MANDIR",
+      "latitude": 19.8588715,
+      "longitude": 75.3642502
+    },
+    {
+      "external_id": "984",
+      "name": "J N COLLEGE",
+      "latitude": 19.8554554,
+      "longitude": 75.3584213
+    },
+    {
+      "external_id": "985",
+      "name": "MORAYA MANGAL KARYALAY",
+      "latitude": 19.8534336,
+      "longitude": 75.3549805
+    },
+    {
+      "external_id": "986",
+      "name": "SHARNAPUR PHATA",
+      "latitude": 19.9106274,
+      "longitude": 75.2378769
+    },
+    {
+      "external_id": "987",
+      "name": "Daulatabad T Point",
+      "latitude": 19.9123764,
+      "longitude": 75.2341614
+    },
+    {
+      "external_id": "988",
+      "name": "Maharashtra Public School",
+      "latitude": 19.9148712,
+      "longitude": 75.2288437
+    },
+    {
+      "external_id": "989",
+      "name": "Devsanskruti Nagar",
+      "latitude": 19.9206104,
+      "longitude": 75.2187958
+    },
+    {
+      "external_id": "990",
+      "name": "Maliwada",
+      "latitude": 19.9257145,
+      "longitude": 75.2093277
+    },
+    {
+      "external_id": "991",
+      "name": "MALIWADA TURN",
+      "latitude": 19.9277363,
+      "longitude": 75.2046127
+    },
+    {
+      "external_id": "992",
+      "name": "Panchayat Samiti",
+      "latitude": 19.8928795,
+      "longitude": 75.3408814
+    },
+    {
+      "external_id": "993",
+      "name": "Nizamuddin Road",
+      "latitude": 19.8871899,
+      "longitude": 75.3409271
+    },
+    {
+      "external_id": "994",
+      "name": "SHAHA BAZAR",
+      "latitude": 19.8908806,
+      "longitude": 75.3410492
+    }
+  ]
+}
